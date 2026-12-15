@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El gato cuántico · Buenas noticias del mundo, cada mañana</title>
+<meta name="description" content="Buenas noticias del mundo, cada mañana: salud, investigación, espacio y cocina. Un boletín gratuito en español de Gemma Banegas.">
+<link rel="canonical" href="https://elgatocuantico.com/">
+<link rel="icon" type="image/png" href="img/gato.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="El gato cuántico">
+<meta property="og:title" content="El gato cuántico">
+<meta property="og:description" content="Buenas noticias del mundo, cada mañana: salud, investigación, espacio y cocina. Un boletín gratuito en español de Gemma Banegas.">
+<meta property="og:url" content="https://elgatocuantico.com/">
+<meta property="og:image" content="https://elgatocuantico.com/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Inter-latin-ext-e3f2b0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Inter-latin-8143a9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Inter-latin-ext-e3f2b0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Inter-latin-8143a9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/PlayfairDisplay-latin-ext-413626.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/PlayfairDisplay-latin-48d1e9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/PlayfairDisplay-latin-ext-413626.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/PlayfairDisplay-latin-48d1e9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(fonts/PlayfairDisplay-latin-ext-413626.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(fonts/PlayfairDisplay-latin-48d1e9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/SourceSerif4-latin-ext-ea2a53.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/SourceSerif4-latin-3084ac.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/SourceSerif4-latin-ext-ea2a53.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/SourceSerif4-latin-3084ac.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14161a);--ink:light-dark(#16181d,#eceae4);--soft:light-dark(#5a5f6a,#a9adb6);
+--rule:light-dark(#16181d,#eceae4);--line:light-dark(#dedfe3,#30343b);--tint:light-dark(#f4f4f6,#1e2127);
+--sun:#ffc93c;--sunink:#16181d;--acc:light-dark(#c2410c,#ff9a5c);
+--salud:light-dark(#0f766e,#5eead4);--inv:light-dark(#4338ca,#a5b4fc);--esp:light-dark(#1e3a8a,#93c5fd);--coc:light-dark(#b45309,#fcd34d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header.mast{background:var(--sun);color:var(--sunink);padding:22px 0 18px;text-align:center;position:relative}
+.sus-top{position:absolute;right:16px;bottom:12px;display:inline-flex;align-items:center;min-height:33px;padding:0 16px;border-radius:999px;background:var(--sunink);color:#fff;font:600 12px Inter,system-ui,sans-serif;text-decoration:none}
+.sus-top:hover{background:#000}
+@media(max-width:759px){header.mast{padding-bottom:56px}}
+.mast h1{font:900 clamp(40px,9vw,72px)/1 "Playfair Display",Georgia,serif;margin:6px 0 10px;letter-spacing:-.01em}
+.mast .lema{font:600 15px/1.4 Inter,system-ui,sans-serif;margin:0}
+.marca{display:flex;align-items:flex-end;justify-content:center;gap:10px 22px;flex-wrap:wrap}
+.gato{height:clamp(130px,24vw,200px);width:auto;margin-bottom:-18px}
+.marca>div{padding-bottom:6px}
+.firma{font:400 13px/1.3 "Playfair Display",Georgia,serif;margin:6px 0 0}
+@media(max-width:520px){.marca{flex-direction:column;align-items:center}.gato{margin-bottom:0}}
+.barra{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:9px 0;margin-top:18px;font:14px/1.4 Inter,system-ui,sans-serif}
+.barra b{font-weight:600}
+nav.secs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px;font:600 14px Inter,system-ui,sans-serif}
+nav.secs a{text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+nav.secs a:hover,nav.secs a:focus-visible{border-color:var(--ink)}
+.intro{font-size:19px;margin:22px 0 8px;color:var(--soft)}
+section.sec{padding-top:26px;margin-top:22px;border-top:2px solid var(--rule)}
+.sec h2{font:900 clamp(30px,5vw,40px)/1.05 "Playfair Display",Georgia,serif;margin:0 0 4px;color:var(--c)}
+.sec .sub{font:14px/1.4 Inter,system-ui,sans-serif;color:var(--soft);margin:0 0 6px}
+article{padding:18px 0;border-bottom:1px solid var(--line)}
+article:last-child{border-bottom:0}
+article h3{font:700 clamp(21px,3.4vw,25px)/1.2 "Playfair Display",Georgia,serif;margin:0 0 8px}
+article p{margin:0 0 10px}
+figure{margin:4px 0 14px}
+figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--tint)}
+figcaption{font:13px/1.4 Inter,system-ui,sans-serif;color:var(--soft);margin-top:5px}
+.nota{font:14px/1.5 Inter,system-ui,sans-serif;background:var(--tint);border-left:3px solid var(--c);padding:8px 12px;margin:0 0 10px}
+.receta{margin-top:10px;padding:20px;border:2px solid var(--c);border-radius:6px}
+.receta h3{margin-top:0}
+.receta .meta{font:14px Inter,system-ui,sans-serif;color:var(--soft);margin:0 0 12px}
+.receta h4{font:600 15px Inter,system-ui,sans-serif;margin:14px 0 6px}
+.receta ul,.receta ol{margin:0;padding-left:22px}
+.receta li{margin:3px 0}
+#fuentes{margin-top:34px;padding-top:24px;border-top:3px double var(--rule)}
+#fuentes h2,#archivo h2{font:900 30px/1.05 "Playfair Display",Georgia,serif;margin:0 0 6px}
+#fuentes .sub{font:14px/1.5 Inter,system-ui,sans-serif;color:var(--soft);margin:0 0 10px}
+#fuentes h3{font:600 15px Inter,system-ui,sans-serif;margin:18px 0 4px;color:var(--c)}
+#fuentes ol{margin:0;padding-left:22px;font:15px/1.45 Inter,system-ui,sans-serif}
+#fuentes li{margin:0 0 12px}
+#fuentes li a{display:block;font-size:13px;color:var(--soft);overflow-wrap:anywhere;text-underline-offset:3px}
+#fuentes .cred{font:13px/1.5 Inter,system-ui,sans-serif;color:var(--soft);margin-top:14px}
+#suscribe{margin-top:34px;padding:24px;background:var(--sun);color:var(--sunink);border-radius:6px}
+#suscribe h2{font:900 30px/1.05 "Playfair Display",Georgia,serif;margin:0 0 8px}
+#suscribe p{margin:0 0 12px}
+#suscribe .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--sunink);color:#fff;font:600 15px Inter,system-ui,sans-serif;text-decoration:none}
+#suscribe .btn[aria-disabled]{opacity:.6;cursor:default}
+#suscribe .capa{font:13px/1.5 Inter,system-ui,sans-serif;margin:16px 0 0;border-top:1px solid #16181d55;padding-top:12px}
+#suscribe .capa dt{font-weight:600;float:left;width:7.5em}
+#suscribe .capa dd{margin:0 0 4px 7.5em}
+#suscribe .capa a{color:inherit}
+.legal{margin-top:14px;border-top:1px solid var(--line)}
+.legal summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 15px Inter,system-ui,sans-serif}
+.legal div{font:14px/1.6 Inter,system-ui,sans-serif;color:var(--ink);padding-bottom:12px}
+.legal h4{font:600 14px Inter,system-ui,sans-serif;margin:14px 0 4px}
+.legal p,.legal ul{margin:0 0 8px}
+.pend{background:light-dark(#fff1c2,#4a3b10);padding:0 4px;border-radius:3px}
+.aviso-salud{font:14px/1.5 Inter,system-ui,sans-serif;border-left:3px solid var(--acc);padding:6px 12px;margin:0 0 14px;color:var(--ink)}
+#archivo{margin-top:34px;padding-top:24px;border-top:3px double var(--rule)}
+#archivo ul{list-style:none;margin:0;padding:0}
+#archivo li a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;min-height:44px}
+#archivo li a[aria-current]{font-weight:600}
+#archivo li span{color:var(--soft);font:14px Inter,system-ui,sans-serif}
+footer{margin:34px 0 0;padding:20px 0 110px;border-top:1px solid var(--rule);font:14px/1.6 Inter,system-ui,sans-serif;color:var(--soft)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#editor{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--ink);color:var(--bg);font:14px/1.4 Inter,system-ui,sans-serif;padding:10px 0;box-shadow:0 -4px 16px #0003}
+#editor[hidden]{display:none}
+#editor .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+#editor span{flex:1 1 200px}
+#editor button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--bg);background:transparent;color:var(--bg);cursor:pointer}
+#editor button.pri{background:var(--sun);border-color:var(--sun);color:var(--sunink)}
+#editor button[hidden]{display:none}
+body.editando [data-k]{outline:1px dashed var(--acc);outline-offset:3px;border-radius:2px;cursor:text}
+body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap marca">
+    <img class="gato" src="img/gato.png" alt="Gato negro y canela sentado, mascota del boletín" width="224" height="480">
+    <div>
+    <h1 id="nombre" data-k="aj.nombre">El gato cuántico</h1>
+    <p class="lema" id="lema" data-k="aj.lema">Buenas noticias del mundo, cada mañana.</p>
+    <p class="firma">por Gemma Banegas</p>
+    </div>
+  </div>
+  <a class="sus-top" id="b-sus-top" href="#suscribe">Suscríbete gratis</a>
+</header>
+<main class="wrap">
+  <div class="barra"><span id="fecha">Edición</span><b id="numero"></b></div>
+  <nav class="secs" aria-label="Secciones" id="nav"></nav>
+  <div id="edicion">Cargando edición…</div>
+  <section id="fuentes" aria-labelledby="fu-t"></section>
+  <section id="suscribe" aria-labelledby="sus-t">
+    <h2 id="sus-t">Recíbelo cada mañana</h2>
+    <p>Suscríbete gratis y te llegará <span class="nom">El gato cuántico</span> a tu correo cada día. Puedes darte de baja cuando quieras con un clic.</p>
+    <a class="btn" id="b-suscribir" href="#suscribe" aria-disabled="true">Suscripción disponible muy pronto</a>
+    <dl class="capa">
+      <dt>Responsable</dt><dd>Gemma Banegas.</dd>
+      <dt>Finalidad</dt><dd>Enviarte el boletín por correo electrónico.</dd>
+      <dt>Legitimación</dt><dd>Tu consentimiento, que puedes retirar en cualquier momento.</dd>
+      <dt>Destinatarios</dt><dd>El proveedor del servicio de envío de correos (<span class="t-prov pend">proveedor pendiente</span>), que actúa por cuenta de la responsable. No se ceden datos a terceros.</dd>
+      <dt>Derechos</dt><dd>Acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a <span class="t-mail pend">correo pendiente</span>.</dd>
+      <dt>Más información</dt><dd><a href="#privacidad">Política de privacidad</a>.</dd>
+    </dl>
+  </section>
+  <section id="archivo" aria-labelledby="arch-t">
+    <h2 id="arch-t">Archivo de ediciones</h2>
+    <ul id="lista"></ul>
+  </section>
+  <footer>
+    <p class="aviso-salud"><strong>Aviso:</strong> la información de este boletín es divulgativa y no sustituye la consulta con un profesional sanitario. Muchos de los avances que contamos están en fase de investigación y todavía no están disponibles como tratamiento.</p>
+    <p>Las noticias proceden de los medios citados en «Fuentes de esta edición». Los resúmenes están redactados en español a partir de esas publicaciones; la información y su autoría pertenecen a cada fuente.</p>
+
+    <details class="legal" id="privacidad">
+      <summary>Política de privacidad</summary>
+      <div>
+        <p>Última actualización: 15 de diciembre de 2026.</p>
+        <h4>1. Responsable del tratamiento</h4>
+        <p>Gemma Banegas · Correo de contacto: <span class="t-mail pend">pendiente</span>.</p>
+        <h4>2. Qué datos tratamos</h4>
+        <ul>
+          <li>Tu dirección de correo electrónico y, si lo indicas, tu nombre.</li>
+          <li>La fecha, la hora y la dirección IP desde la que te suscribiste y confirmaste, como prueba de tu consentimiento.</li>
+          <li>Datos de interacción con los correos (si se abren y en qué enlaces se pulsa), que usamos de forma agregada para mejorar el boletín.</li>
+        </ul>
+        <h4>3. Para qué los usamos</h4>
+        <p>Solo para enviarte el boletín <span class="nom">El gato cuántico</span> y, si las hay, comunicaciones sobre el propio boletín (por ejemplo, cambios de horario o de formato). No elaboramos perfiles comerciales ni vendemos tus datos.</p>
+        <h4>4. Base legal</h4>
+        <p>Tu consentimiento (artículo 6.1.a del Reglamento General de Protección de Datos), que das al marcar la casilla y confirmar tu suscripción. Puedes retirarlo en cualquier momento, sin que eso afecte a los envíos anteriores.</p>
+        <h4>5. Cuánto tiempo los guardamos</h4>
+        <p>Mientras sigas suscrito o suscrita. Cuando te des de baja dejaremos de enviarte correos y borraremos tus datos, salvo la prueba de tu consentimiento y de tu baja, que se conservará bloqueada durante el tiempo en que pudieran exigirse responsabilidades legales.</p>
+        <h4>6. Quién más accede a tus datos</h4>
+        <p>El proveedor de envío de correos <span class="t-prov pend">pendiente</span>, que trata los datos por cuenta de la responsable con un contrato de encargo de tratamiento. <span class="t-trans">Los datos se alojan en la Unión Europea.</span> No se ceden datos a terceros salvo obligación legal.</p>
+        <h4>7. Tus derechos</h4>
+        <p>Puedes pedir el acceso, la rectificación o la supresión de tus datos, oponerte a su tratamiento, limitarlo o solicitar su portabilidad, escribiendo a <span class="t-mail pend">pendiente</span>. Para darte de baja basta con pulsar el enlace que aparece al final de cada correo. Si crees que no hemos atendido bien tu petición, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+        <h4>8. Edad mínima</h4>
+        <p>Para suscribirte debes tener al menos 14 años.</p>
+        <h4>9. Esta página</h4>
+        <p>Esta página no usa cookies propias de publicidad ni de analítica, y las tipografías se sirven desde la propia página. Está alojada en GitHub Pages (GitHub, Inc., Estados Unidos), que registra datos técnicos de la visita, como la dirección IP, por motivos de seguridad, según su propia política de privacidad.</p>
+      </div>
+    </details>
+
+    <details class="legal" id="aviso-legal">
+      <summary>Aviso legal</summary>
+      <div>
+        <h4>Titular</h4>
+        <p>Titular: Gemma Banegas · Correo de contacto: <span class="t-mail pend">pendiente</span>. <span class="nom">El gato cuántico</span> es un proyecto personal, gratuito y sin ánimo de lucro.</p>
+        <h4>Objeto</h4>
+        <p><span class="nom">El gato cuántico</span> es un boletín gratuito de buenas noticias de salud, investigación, espacio y cocina, con fines informativos y divulgativos.</p>
+        <h4>Contenidos y propiedad intelectual</h4>
+        <p>Los resúmenes son textos propios redactados a partir de noticias publicadas por otros medios, que se citan y enlazan en cada edición. Los derechos sobre los artículos originales pertenecen a sus autores y editores. Las imágenes de las noticias son de uso libre y llevan su crédito (por ejemplo, NASA). La ilustración del gato y el diseño del boletín pertenecen a su titular.</p>
+        <p>Si eres titular de algún contenido y crees que se ha usado de forma incorrecta, escríbenos a <span class="t-mail pend">pendiente</span> y lo revisaremos o retiraremos.</p>
+        <h4>Enlaces</h4>
+        <p>Los enlaces a otras webs se ofrecen para que puedas consultar la fuente original. No controlamos esos sitios y no respondemos de su contenido.</p>
+        <h4>Salud</h4>
+        <p>La información sobre salud es divulgativa y no constituye consejo médico.</p>
+      </div>
+    </details>
+  </footer>
+</main>
+<div id="editor" hidden>
+  <div class="wrap">
+    <span id="estado">Modo revisión: solo tú ves esta barra.</span>
+    <button id="b-editar" class="pri" type="button">Editar textos</button>
+    <button id="b-guardar" class="pri" type="button" hidden>Guardar cambios</button>
+    <button id="b-descartar" type="button" hidden>Descartar</button>
+  </div>
+</div>
+<script>
+{
+const EDICIONES = [
+ {
+  "fecha": "martes, 15 de diciembre de 2026",
+  "id": "2026-12-15",
+  "intro": "Hoy toca una vacuna que encoge tumores infantiles, un telescopio que estrena sus primeras fotos del universo y una buena razón para ponerse el delantal esta semana. Así que vamos a darle caña, empezamos.",
+  "numero": 1,
+  "secciones": [
+   {
+    "color": "--salud",
+    "id": "salud",
+    "noticias": [
+     {
+      "f": "ScienceDaily (nota de prensa del RCSI), 7 de diciembre de 2026",
+      "nota": "Todavía es un estudio en animales: falta comprobar que funcione en personas.",
+      "p": [
+       "Un equipo de la Universidad RCSI de Medicina y Ciencias de la Salud (Irlanda), junto a la Universidad Queen's de Belfast, ha diseñado una vacuna experimental de ARNm contra el neuroblastoma, un cáncer que causa cerca del 15 % de las muertes por cáncer en la infancia. La vacuna enseña al sistema inmunitario a reconocer una proteína, llamada GPC2, que aparece en la superficie de las células tumorales.",
+       "En ratones, el tamaño de los tumores bajó un 70 % y su aparición se retrasó entre 10 y 11 días. Como la misma proteína está presente en otros cánceres, el enfoque podría adaptarse a ellos."
+      ],
+      "t": "Una vacuna de ARNm reduce un 70 % los tumores de un cáncer infantil en ensayos de laboratorio",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm"
+     },
+     {
+      "f": "ScienceDaily (Science China Press), 11 de diciembre de 2026",
+      "nota": "Los propios autores piden más estudios para confirmar el beneficio en otras poblaciones.",
+      "p": [
+       "Un ensayo clínico con 614 pacientes en 40 hospitales de China ha probado la edaravona en comprimidos, un antioxidante ya autorizado para el ictus en China y Japón, tomado dos veces al día durante 28 días desde las primeras 24 horas.",
+       "A los tres meses, el 65,4 % de los pacientes tratados apenas tenía secuelas, frente al 47,1 % de quienes tomaron placebo, y sin más efectos adversos graves. Los resultados se han publicado en la revista Science Bulletin."
+      ],
+      "t": "Una pastilla ya conocida mejora la recuperación tras un ictus",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+     },
+     {
+      "f": "ScienceDaily (Vanderbilt University Medical Center), 14 de diciembre de 2026",
+      "nota": "Es un estudio piloto con 16 mujeres. Ya se está reclutando un ensayo más grande.",
+      "p": [
+       "Investigadores del Centro Médico de la Universidad Vanderbilt (EE. UU.) observaron que la empagliflozina, un medicamento habitual contra la diabetes, redujo en solo dos semanas unas agrupaciones de células de la sangre relacionadas con la inflamación de las arterias. El efecto siguió aumentando a los tres meses y no apareció en el grupo que solo hizo dieta.",
+       "El trabajo, publicado en la revista Circulation, apunta a una nueva forma en que este fármaco podría proteger el corazón."
+      ],
+      "t": "Un fármaco para la diabetes calma la inflamación de los vasos sanguíneos en dos semanas",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+     }
+    ],
+    "sub": "Avances médicos y bienestar",
+    "titulo": "Salud"
+   },
+   {
+    "color": "--inv",
+    "id": "investigacion",
+    "noticias": [
+     {
+      "f": "ScienceDaily (Stanford University), 14 de diciembre de 2026",
+      "p": [
+       "Ingenieros de la Universidad de Stanford, con colaboradores como el fabricante de chips TSMC, han creado cintas de fosfuro de niobio de apenas 5 nanómetros de ancho. Al contrario que el cobre, que conduce peor cuanto más fino es, este material conduce mejor al estrecharse.",
+       "Funciona a temperatura ambiente y se puede fabricar con las técnicas actuales de la industria, lo que podría dar lugar a chips más rápidos y eficientes. El estudio se publica en Nature."
+      ],
+      "t": "Unos cables diminutos que conducen mejor que el cobre",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+     },
+     {
+      "f": "ScienceDaily (The Conversation; estudio en Marine Biology), 12 de diciembre de 2026",
+      "p": [
+       "Científicos en Australia colocaron cámaras en tiburones ballena jóvenes cerca del arrecife de Ningaloo y grabaron su día a día durante 24 horas. Identificaron 36 comportamientos distintos.",
+       "La sorpresa: comen a lo largo de toda la columna de agua, hasta unos 70 metros de profundidad, y no solo en superficie como se creía. Alternan formas de alimentarse que ahorran energía con atracones cuando encuentran bancos de kril. Esa flexibilidad podría ayudarles a sobrevivir cuando escasea la comida."
+      ],
+      "t": "Cámaras a bordo de tiburones ballena revelan cómo come el pez más grande del mundo",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm"
+     },
+     {
+      "f": "ScienceDaily (Illinois Natural History Survey), 9 de diciembre de 2026",
+      "p": [
+       "Un estudiante del Instituto de Historia Natural de Illinois (EE. UU.) se fijó en un ejemplar que llevaba casi 60 años en la colección. Tras analizar su ADN junto a investigadores mexicanos y de la Universidad de Leiden, el equipo confirmó que se trata de una culebra desconocida para la ciencia.",
+       "Se llama Thamnophis citlaltepetl, en honor al nombre indígena del Pico de Orizaba, y vive en los bosques de niebla de Hidalgo y Veracruz, en México."
+      ],
+      "t": "Una serpiente guardada en un museo desde 1965 resulta ser una especie nueva",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm"
+     }
+    ],
+    "sub": "Ciencia y descubrimientos",
+    "titulo": "Investigación"
+   },
+   {
+    "color": "--esp",
+    "id": "espacio",
+    "noticias": [
+     {
+      "f": "Space.com, 7 de diciembre de 2026",
+      "img": {
+       "alt": "La nebulosa de Orión vista por el telescopio Roman, con nubes de gas naranjas y azules",
+       "cred": "NASA, STScI, Caltech/IPAC",
+       "src": "img/roman-orion.jpg"
+      },
+      "p": [
+       "La NASA presentó el 7 de diciembre las primeras imágenes científicas del telescopio Nancy Grace Roman, lanzado el 30 de agosto. Entre ellas hay una vista del centro de la Vía Láctea con unos 300 millones de estrellas, los «Acantilados Cósmicos» de la nebulosa de Carina con 2,5 millones de estrellas y la nebulosa de Orión.",
+       "Roman empezará su misión científica en enero y, según la agencia, podría descubrir más de 100.000 planetas fuera del sistema solar."
+      ],
+      "t": "El telescopio espacial Roman de la NASA enseña sus primeras imágenes",
+      "u": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+     },
+     {
+      "f": "ScienceDaily (NASA), 13 de diciembre de 2026",
+      "img": {
+       "alt": "La barra central de la Gran Nube de Magallanes, llena de estrellas anaranjadas",
+       "cred": "NASA, STScI, Caltech/IPAC",
+       "src": "img/roman-lmc.jpg"
+      },
+      "p": [
+       "Otra de las imágenes de Roman muestra la barra central de la Gran Nube de Magallanes, una galaxia vecina que orbita la nuestra. En ella aparecen más de 10 millones de estrellas, entre ellas miles de «cefeidas», estrellas que cambian de brillo y sirven de regla para medir distancias en el universo."
+      ],
+      "t": "Diez millones de estrellas en una sola foto de la Gran Nube de Magallanes",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
+     },
+     {
+      "f": "Space.com, 7 de diciembre de 2026",
+      "p": [
+       "Un cohete Falcon 9 despegó el 7 de diciembre desde California con 32 satélites de internet para la empresa francesa Eutelsat. Es el primer paso para renovar la constelación OneWeb, que prevé sustituir sus satélites más antiguos por 669 nuevos.",
+       "La primera etapa del cohete volvió a tierra unos cinco minutos después: era su noveno vuelo, un ejemplo más de cohetes reutilizables."
+      ],
+      "t": "La europea Eutelsat lanza los primeros 32 satélites de su nueva red OneWeb",
+      "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg"
+     }
+    ],
+    "sub": "Exploración, telescopios y lanzamientos",
+    "titulo": "Espacio"
+   },
+   {
+    "color": "--coc",
+    "id": "cocina",
+    "noticias": [
+     {
+      "f": "ScienceDaily (BMJ Group), 10 de diciembre de 2026",
+      "nota": "Es un estudio de observación: muestra una relación, no demuestra que cocinar sea la causa.",
+      "p": [
+       "Un estudio con casi 11.000 personas mayores de 65 años en Japón, seguidas durante seis años, encontró que quienes cocinaban desde cero al menos una vez por semana tenían alrededor de un 25 % menos de riesgo de demencia.",
+       "Lo más llamativo: entre quienes tenían poca destreza en la cocina, el riesgo era hasta un 67 % menor. El trabajo se publica en el Journal of Epidemiology and Community Health."
+      ],
+      "t": "Cocinar una vez por semana se asocia con menos riesgo de demencia",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm"
+     },
+     {
+      "f": "CultureMap Houston, 17 de noviembre de 2026",
+      "p": [
+       "La campaña solidaria Houston Restaurant Weeks (EE. UU.) cerró 2026 con 2.012.076 dólares donados al Banco de Alimentos de Houston y otros de la región. Los restaurantes vendieron más de 556.000 menús especiales, y cada uno aportaba entre 1 y 5 dólares.",
+       "Como el banco de alimentos convierte cada dólar en tres comidas, la cifra equivale a unos seis millones de platos para familias que lo necesitan."
+      ],
+      "t": "Los restaurantes de Houston recaudan más de 2 millones de dólares para bancos de alimentos",
+      "u": "https://houston.culturemap.com/news/restaurants-bars/houston-restaurant-weeks-donation-2026/"
+     }
+    ],
+    "receta": {
+     "extra": "Y si cocinar una vez por semana ayuda a la cabeza, esta es una buena forma de empezar.",
+     "f": "Basada en la receta de Alicia Martínez García en «Recetas para una cuarentena», Universidad Pablo de Olavide",
+     "ing": [
+      "450 g de calabaza",
+      "150 g de patata",
+      "100 g de zanahoria",
+      "100 g de puerro",
+      "1 pastilla de caldo",
+      "Aceite de oliva, sal, pimienta y especias al gusto",
+      "Opcional: una porción de queso"
+     ],
+     "meta": "5 raciones · Fácil · Unos 20 minutos",
+     "pasos": [
+      "Pela y trocea las verduras.",
+      "Dora el puerro con un chorrito de aceite de oliva en una olla grande durante unos 5 minutos.",
+      "Añade la calabaza, la patata y la zanahoria, y cúbrelas justo con agua. Incorpora la pastilla de caldo.",
+      "Cuando hierva, tapa y deja cocer unos 10 minutos, hasta que la calabaza esté tierna.",
+      "Retira del fuego y tritura. Si quieres, añade el queso al triturar.",
+      "Ajusta de sal, pimienta y especias, y sirve."
+     ],
+     "t": "Receta del día: crema de calabaza",
+     "u": "https://www.upo.es/recetasparaunacuarentena/2025/04/23/crema-de-calabaza/"
+    },
+    "sub": "Una buena noticia y una receta",
+    "titulo": "Cocina"
+   }
+  ]
+ }
+];
+
+const TITULAR = { nif: "", dir: "", mail: "cuanticoeselgato@gmail.com", prov: "Brevo", form: "https://92ef0c78.sibforms.com/serve/MUIFAH-zhlcsEexgoCchs948fD1tfjkzO47a_lV6wf8V_DxQ8YH4fxle67JYtEQBgf6_f0p_UyADSRo3XvyqyDlmpYuICl3VSf9IugA1quqripMjyrL_8wlYW5nvbGKr8MVYcgKdp_RIcbBLnS3UykUBOXpaOyiw93yc7cJm14EbQDx-Kz0xzjZNW41yy8g-8m5dYFTWbo51V0tS3w==", ue: true };
+function rellenar() {
+  for (const [c, v] of [["t-nif", TITULAR.nif], ["t-dir", TITULAR.dir], ["t-mail", TITULAR.mail], ["t-prov", TITULAR.prov]])
+    if (v) for (const el of document.getElementsByClassName(c)) { el.textContent = v; el.classList.remove('pend'); }
+  if (!TITULAR.ue) for (const el of document.getElementsByClassName('t-trans')) el.textContent = '';
+  const b = $('b-suscribir');
+  if (/^https:\/\//.test(TITULAR.form)) { const t = $('b-sus-top'); t.href = TITULAR.form; t.target = '_blank'; t.rel = 'noopener'; b.href = TITULAR.form; b.removeAttribute('aria-disabled'); b.textContent = 'Quiero suscribirme'; b.target = '_blank'; b.rel = 'noopener'; }
+  else b.addEventListener('click', e => e.preventDefault());
+}
+const AJ0 = { nombre: "El gato cuántico", lema: "Buenas noticias del mundo, cada mañana." };
+let AJ = { ...AJ0 };
+const guardadas = {};
+let actual = '', ED = null, db = null, editando = false;
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const url = u => /^https:\/\//.test(u || '') ? esc(u) : '#';
+const k = path => ` data-k="${path}"`;
+const $ = id => document.getElementById(id);
+
+function noticia(n, b) {
+  const img = n.img ? `<figure><img src="${esc(n.img.src)}" alt="${esc(n.img.alt)}" loading="lazy"><figcaption>Imagen: ${esc(n.img.cred)}</figcaption></figure>` : '';
+  return `<article><h3${k(b+'.t')}>${esc(n.t)}</h3>${img}${n.p.map((x,i) => `<p${k(b+'.p.'+i)}>${esc(x)}</p>`).join('')}${n.nota ? `<p class="nota"${k(b+'.nota')}>${esc(n.nota)}</p>` : ''}</article>`;
+}
+function receta(r, b) {
+  return `<div class="receta"><h3${k(b+'.t')}>${esc(r.t)}</h3><p class="meta"${k(b+'.meta')}>${esc(r.meta)}</p><h4>Ingredientes</h4><ul>${r.ing.map((x,i) => `<li${k(b+'.ing.'+i)}>${esc(x)}</li>`).join('')}</ul><h4>Preparación</h4><ol>${r.pasos.map((x,i) => `<li${k(b+'.pasos.'+i)}>${esc(x)}</li>`).join('')}</ol>${r.extra ? `<p style="margin-top:12px"${k(b+'.extra')}>${esc(r.extra)}</p>` : ''}</div>`;
+}
+function fuentes(ed) {
+  const creds = [];
+  const bloques = ed.secciones.map(s => {
+    const items = s.noticias.map(n => { if (n.img) creds.push(`${n.t}: ${n.img.cred}`); return n; }).slice();
+    if (s.receta) items.push({ t: s.receta.t, f: s.receta.f, u: s.receta.u });
+    return `<div style="--c:var(${s.color})"><h3>${esc(s.titulo)}</h3><ol>${items.map(n => `<li>${esc(n.t)}<a href="${url(n.u)}" target="_blank" rel="noopener">${esc(n.f)} · ${esc(n.u)}</a></li>`).join('')}</ol></div>`;
+  }).join('');
+  return `<h2 id="fu-t">Fuentes de esta edición</h2><p class="sub">Todas las noticias de hoy salen de estas publicaciones. Pulsa cada enlace para leer el artículo original.</p>${bloques}${creds.length ? `<p class="cred">Imágenes de uso libre: ${creds.map(esc).join(' · ')}.</p>` : ''}`;
+}
+
+function pintar() {
+  $('nombre').textContent = AJ.nombre; for (const el of document.getElementsByClassName('nom')) el.textContent = AJ.nombre; $('lema').textContent = AJ.lema;
+  $('fecha').textContent = ED.fecha.charAt(0).toUpperCase() + ED.fecha.slice(1);
+  $('numero').textContent = 'Nº ' + ED.numero;
+  $('nav').innerHTML = ED.secciones.map(s => `<a href="#${esc(s.id)}" style="color:var(${s.color})">${esc(s.titulo)}</a>`).join('') + `<a href="#fuentes">Fuentes</a><a href="#suscribe">Suscríbete</a><a href="#archivo">Archivo</a>`;
+  $('edicion').innerHTML = `<p class="intro"${k('intro')}>${esc(ED.intro)}</p>` + ED.secciones.map((s, si) =>
+    `<section class="sec" id="${esc(s.id)}" style="--c:var(${s.color})"><h2>${esc(s.titulo)}</h2><p class="sub">${esc(s.sub)}</p>${s.noticias.map((n, ni) => noticia(n, `secciones.${si}.noticias.${ni}`)).join('')}${s.receta ? receta(s.receta, `secciones.${si}.receta`) : ''}</section>`).join('');
+  $('fuentes').innerHTML = fuentes(ED);
+  $('lista').innerHTML = EDICIONES.map(e =>
+    `<li><a href="#e-${esc(e.id)}"${e.id === ED.id ? ' aria-current="page"' : ''}>${esc(e.fecha)}<span>Nº ${e.numero}</span></a></li>`).join('');
+  if (editando) activarEdicion(true);
+}
+
+function elegir() {
+  const h = location.hash.slice(1);
+  const id = h.startsWith('e-') ? h.slice(2) : actual;
+  const base = EDICIONES.find(e => e.id === id) || EDICIONES[0];
+  if (base.id !== actual || !ED) { actual = base.id; ED = structuredClone(guardadas[base.id] || base); }
+  pintar();
+  if (h && !h.startsWith('e-')) { const el = $(h); if (el) { if (el.tagName === 'DETAILS') el.open = true; el.scrollIntoView(); } }
+  else if (h.startsWith('e-')) window.scrollTo(0, 0);
+}
+
+function fijar(obj, path, val) {
+  const ps = path.split('.'); let o = obj;
+  for (let i = 0; i < ps.length - 1; i++) o = o[ps[i]];
+  o[ps[ps.length - 1]] = val;
+}
+function activarEdicion(on) {
+  document.body.classList.toggle('editando', on);
+  for (const el of document.querySelectorAll('[data-k]')) {
+    if (on) { el.setAttribute('contenteditable', 'plaintext-only'); if (el.contentEditable !== 'plaintext-only') el.contentEditable = 'true'; }
+    else el.removeAttribute('contenteditable');
+  }
+}
+function modo(on) {
+  editando = on; activarEdicion(on);
+  $('b-editar').hidden = on; $('b-guardar').hidden = !on; $('b-descartar').hidden = !on;
+  $('estado').textContent = on ? 'Pulsa sobre cualquier texto para cambiarlo. Los enlaces de las fuentes no se tocan.' : 'Modo revisión: solo tú ves esta barra.';
+}
+
+$('b-editar').addEventListener('click', () => modo(true));
+$('b-descartar').addEventListener('click', () => {
+  const base = EDICIONES.find(e => e.id === actual);
+  ED = structuredClone(guardadas[actual] || base); modo(false); pintar();
+  $('estado').textContent = 'Cambios descartados.';
+});
+$('b-guardar').addEventListener('click', async () => {
+  const nuevo = structuredClone(ED), aj = { ...AJ };
+  for (const el of document.querySelectorAll('[data-k]')) {
+    const v = el.textContent.replace(/\s+/g, ' ').trim();
+    const p = el.dataset.k;
+    if (p.startsWith('aj.')) aj[p.slice(3)] = v || AJ0[p.slice(3)]; else fijar(nuevo, p, v);
+  }
+  $('estado').textContent = 'Guardando…';
+  try {
+    await db.doc('ediciones/' + actual).set({ contenido: nuevo, actualizado: Date.now() });
+    await db.doc('ajustes/general').set(aj);
+    ED = nuevo; AJ = aj; guardadas[actual] = structuredClone(nuevo);
+    modo(false); pintar();
+    $('estado').textContent = 'Guardado a las ' + new Date().toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) + '. Avisa a Claude cuando esté lista para publicar.';
+  } catch (e) {
+    $('estado').textContent = 'No se ha podido guardar. Prueba otra vez en unos segundos.';
+  }
+});
+
+window.addEventListener('hashchange', elegir);
+rellenar();
+elegir();
+
+(async () => {
+  try {
+    const [d, u] = await Promise.all([window.claude?.use?.('db'), window.claude?.use?.('user')]);
+    if (!d) return;
+    db = d;
+    const [snapA, ...snaps] = await Promise.all([db.doc('ajustes/general').get(), ...EDICIONES.map(e => db.doc('ediciones/' + e.id).get())]);
+    if (snapA.exists) AJ = { ...AJ0, ...snapA.data() };
+    snaps.forEach((s, i) => { const c = s.exists && s.data().contenido; if (c && Array.isArray(c.secciones)) guardadas[EDICIONES[i].id] = c; });
+    if (!editando) { ED = structuredClone(guardadas[actual] || EDICIONES.find(e => e.id === actual)); pintar(); }
+    const owner = (await u?.isOwner?.()) ?? false;
+    if (owner) $('editor').hidden = false;
+  } catch (e) { /* sin base de datos: se muestra la edición publicada */ }
+})();
+}
+</script>
+</body>
+</html>
