@@ -162,14 +162,15 @@ section.sec{padding-top:26px;margin-top:22px;border-top:2px solid var(--rule)}
 .sec .sub{font:14px/1.4 Inter,system-ui,sans-serif;color:var(--soft);margin:0 0 6px}
 article{padding:18px 0;border-bottom:1px solid var(--line)}
 article:last-child{border-bottom:0}
-article h3{font:700 clamp(21px,3.4vw,25px)/1.2 "Playfair Display",Georgia,serif;margin:0 0 8px}
+article h3{font:800 clamp(22px,3.6vw,27px)/1.2 "Playfair Display",Georgia,serif;margin:0 0 10px;color:var(--c)}
+article h3::before{content:"";display:block;width:34px;height:3px;background:var(--c);border-radius:2px;margin-bottom:10px}
 article p{margin:0 0 10px}
 figure{margin:4px 0 14px}
 figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--tint)}
 figcaption{font:13px/1.4 Inter,system-ui,sans-serif;color:var(--soft);margin-top:5px}
 .nota{font:14px/1.5 Inter,system-ui,sans-serif;background:var(--tint);border-left:3px solid var(--c);padding:8px 12px;margin:0 0 10px}
 .receta{margin-top:10px;padding:20px;border:2px solid var(--c);border-radius:6px}
-.receta h3{margin-top:0}
+.receta h3{margin-top:0;color:var(--c)}
 .receta .meta{font:14px Inter,system-ui,sans-serif;color:var(--soft);margin:0 0 12px}
 .receta h4{font:600 15px Inter,system-ui,sans-serif;margin:14px 0 6px}
 .receta ul,.receta ol{margin:0;padding-left:22px}
