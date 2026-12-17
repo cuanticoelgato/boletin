@@ -143,7 +143,8 @@ a{color:inherit}
 header.mast{background:var(--sun);color:var(--sunink);padding:22px 0 18px;text-align:center;position:relative}
 .sus-top{position:absolute;right:16px;bottom:12px;display:inline-flex;align-items:center;min-height:33px;padding:0 16px;border-radius:999px;background:var(--sunink);color:#fff;font:600 12px Inter,system-ui,sans-serif;text-decoration:none}
 .sus-top:hover{background:#000}
-@media(max-width:759px){header.mast{padding-bottom:56px}}
+.mast .sus-top{display:none}
+@media(max-width:759px){header.mast{padding-bottom:18px}.gato{height:110px}.gancho button{flex:1 1 100%}}
 .mast h1{font:900 clamp(40px,9vw,72px)/1 "Playfair Display",Georgia,serif;margin:6px 0 10px;letter-spacing:-.01em}
 .mast .lema{font:600 15px/1.4 Inter,system-ui,sans-serif;margin:0}
 .marca{display:flex;align-items:flex-end;justify-content:center;gap:10px 22px;flex-wrap:wrap}
@@ -215,6 +216,35 @@ footer{margin:34px 0 0;padding:20px 0 110px;border-top:1px solid var(--rule);fon
 #editor button[hidden]{display:none}
 body.editando [data-k]{outline:1px dashed var(--acc);outline-offset:3px;border-radius:2px;cursor:text}
 body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)}
+
+.gancho{background:var(--tint);border-bottom:3px double var(--rule);padding:30px 0 34px}
+.gancho .wrap{max-width:980px;display:grid;grid-template-columns:1fr 300px;gap:34px;align-items:center}
+.gancho .kick{font:600 13px/1.3 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acc);margin:0 0 10px}
+.gancho h2{font:900 clamp(32px,5.4vw,50px)/1.05 "Playfair Display",Georgia,serif;margin:0 0 14px;letter-spacing:-.01em}
+.gancho h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.gancho .bajada{font-size:19px;line-height:1.5;color:var(--soft);margin:0 0 20px}
+.gancho form{display:flex;flex-wrap:wrap;gap:10px;max-width:520px}
+.gancho input[type=email]{flex:1 1 230px;min-height:52px;padding:0 16px;border:2px solid var(--ink);border-radius:999px;font:16px Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+.gancho button{min-height:52px;padding:0 24px;border:0;border-radius:999px;background:var(--sun);color:var(--sunink);font:700 16px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 0 var(--sunink)}
+.gancho button:hover{filter:brightness(.95)}
+.gancho .ok{flex:1 1 100%;display:flex;gap:8px;align-items:flex-start;font:13px/1.45 Inter,system-ui,sans-serif;color:var(--soft)}
+.gancho .ok input{margin-top:2px;width:18px;height:18px;flex:none}
+.gancho .ok a{color:inherit}
+.gancho .mini{font:13px/1.5 Inter,system-ui,sans-serif;color:var(--soft);margin:12px 0 0}
+.gancho .mini b{color:var(--ink)}
+.gancho .trampa{position:absolute;left:-5000px}
+.gancho .msg{flex:1 1 100%;font:600 15px/1.45 Inter,system-ui,sans-serif;margin:0}
+.gancho .prueba{margin:20px 0 0;padding:12px 14px;border:1.5px dashed var(--line);border-radius:8px;font:13px/1.45 Inter,system-ui,sans-serif;color:var(--soft);max-width:520px}
+.gancho .leer{display:inline-block;margin-top:16px;font:600 15px Inter,system-ui,sans-serif;text-underline-offset:4px}
+.movil{justify-self:center;width:260px;aspect-ratio:9/18.5;background:#16181d;border-radius:40px;padding:12px;box-shadow:0 18px 40px #0003;position:relative;transform:rotate(2.5deg)}
+.movil::before{content:"";position:absolute;top:20px;left:50%;width:70px;height:18px;margin-left:-35px;background:#16181d;border-radius:12px;z-index:2}
+.movil .pant{height:100%;border-radius:30px;overflow:hidden;background:#f4f1ea;display:flex;flex-direction:column}
+.movil .bandeja{background:#fff;padding:36px 14px 10px;font:11px/1.35 Inter,system-ui,sans-serif;color:#16181d;border-bottom:1px solid #e5e5e5}
+.movil .bandeja b{display:block;font-size:12px}
+.movil .bandeja span{color:#5a5f6a}
+.movil img{width:100%;display:block}
+.movil .pie{font:600 12px Inter,system-ui,sans-serif;text-align:center;margin-top:12px;color:var(--soft)}
+@media(max-width:759px){header.mast{padding-bottom:18px}.gato{height:110px}.gancho button{flex:1 1 100%}.gancho .wrap{grid-template-columns:1fr;gap:26px}.movil{width:220px;transform:none}.gancho{padding:24px 0 30px}}
 </style>
 </head>
 <body>
@@ -229,6 +259,32 @@ body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)
   </div>
   <a class="sus-top" id="b-sus-top" href="#suscribe">Suscríbete gratis</a>
 </header>
+<section class="gancho" id="gancho" aria-labelledby="g-t">
+  <div class="wrap">
+    <div>
+      <p class="kick">Gratis · en tu correo · cada mañana</p>
+      <h2 id="g-t">Las buenas noticias del mundo, <em>en 3 minutos</em>.</h2>
+      <p class="bajada">Salud, investigación, espacio y una receta para hoy. Noticias reales, explicadas sin complicaciones y con su fuente. Sin política ni deportes.</p>
+      <form id="f-gancho" method="POST" action="https://92ef0c78.sibforms.com/serve/MUIFAH-zhlcsEexgoCchs948fD1tfjkzO47a_lV6wf8V_DxQ8YH4fxle67JYtEQBgf6_f0p_UyADSRo3XvyqyDlmpYuICl3VSf9IugA1quqripMjyrL_8wlYW5nvbGKr8MVYcgKdp_RIcbBLnS3UykUBOXpaOyiw93yc7cJm14EbQDx-Kz0xzjZNW41yy8g-8m5dYFTWbo51V0tS3w==" target="_blank">
+        <input type="email" name="EMAIL" required placeholder="Tu correo electrónico" aria-label="Tu correo electrónico" autocomplete="email">
+        <button type="submit">Suscribirme gratis</button>
+        <label class="ok"><input type="checkbox" name="OPT_IN" value="1" required> <span>Tengo al menos 14 años y quiero recibir el boletín El gato cuántico por correo electrónico. He leído la <a href="#privacidad">política de privacidad</a>.</span></label>
+        <input class="trampa" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="locale" value="es">
+        <p class="msg" id="g-msg" role="status" hidden></p>
+      </form>
+      <p class="mini">Te llegará un correo para confirmar. <b>Te das de baja con un clic</b>, cuando quieras.</p>
+      <a class="leer" href="#nav">O lee la edición de hoy ↓</a>
+    </div>
+    <div>
+      <div class="movil" aria-hidden="true"><div class="pant">
+        <div class="bandeja"><b>El gato cuántico</b><span>Buenas noticias de hoy</span></div>
+        <img src="img/correo-movil.png" alt="">
+      </div></div>
+      <p class="pie">Así te llega cada mañana</p>
+    </div>
+  </div>
+</section>
 <main class="wrap">
   <div class="barra"><span id="fecha">Edición</span><b id="numero"></b></div>
   <nav class="secs" aria-label="Secciones" id="nav"></nav>
@@ -1082,6 +1138,14 @@ elegir();
   } catch (e) { /* sin base de datos: se muestra la edición publicada */ }
 })();
 }
+</script>
+<script>
+(()=>{const f=document.getElementById('f-gancho');if(!f)return;const m=document.getElementById('g-msg');
+f.addEventListener('submit',async e=>{e.preventDefault();const b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.success!==false){f.querySelectorAll('input,button,label').forEach(x=>x.hidden=true);m.hidden=false;m.textContent='¡Gracias! Mira tu correo y pulsa el enlace para confirmar la suscripción. Si no lo ves, revisa la carpeta de spam.';try{window.goatcounter&&goatcounter.count({path:'suscripcion-portada',event:true})}catch(_){}}
+else{m.hidden=false;m.textContent=j.message||Object.values(j.errors||{})[0]||'No se ha podido completar. Revisa el correo e inténtalo de nuevo.';b.disabled=false;b.textContent='Suscribirme gratis'}}
+catch(_){f.submit();b.disabled=false;b.textContent='Suscribirme gratis'}});})();
 </script>
 <script data-goatcounter="https://elgatocuantico.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
