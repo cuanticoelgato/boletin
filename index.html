@@ -134,7 +134,7 @@
 --bg:light-dark(#ffffff,#14161a);--ink:light-dark(#16181d,#eceae4);--soft:light-dark(#5a5f6a,#a9adb6);
 --rule:light-dark(#16181d,#eceae4);--line:light-dark(#dedfe3,#30343b);--tint:light-dark(#f4f4f6,#1e2127);
 --sun:#ffc93c;--sunink:#16181d;--acc:light-dark(#c2410c,#ff9a5c);
---salud:light-dark(#0f766e,#5eead4);--inv:light-dark(#4338ca,#a5b4fc);--esp:light-dark(#1e3a8a,#93c5fd);--coc:light-dark(#b45309,#fcd34d)}
+--salud:light-dark(#0f766e,#5eead4);--inv:light-dark(#4338ca,#a5b4fc);--esp:light-dark(#1e3a8a,#93c5fd);--coc:light-dark(#b45309,#fcd34d);--btc:light-dark(#9a3412,#fdba74)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
@@ -221,7 +221,7 @@ body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)
 .gancho .wrap{max-width:980px;display:grid;grid-template-columns:1fr 300px;gap:34px;align-items:center}
 .gancho .kick{font:600 13px/1.3 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acc);margin:0 0 10px}
 .gancho h2{font:900 clamp(32px,5.4vw,50px)/1.05 "Playfair Display",Georgia,serif;margin:0 0 14px;letter-spacing:-.01em}
-.gancho h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.gancho h2 em{font-style:normal;color:var(--sunink);background:var(--sun);padding:0 .12em;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .gancho .bajada{font-size:19px;line-height:1.5;color:var(--soft);margin:0 0 20px}
 .gancho form{display:flex;flex-wrap:wrap;gap:10px;max-width:520px}
 .gancho input[type=email]{flex:1 1 230px;min-height:52px;padding:0 16px;border:2px solid var(--ink);border-radius:999px;font:16px Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
@@ -369,6 +369,245 @@ body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)
 <script>
 {
 const EDICIONES = [
+ {
+  "fecha": "viernes, 18 de diciembre de 2026",
+  "id": "2026-12-18",
+  "numero": 4,
+  "intro": "¡Miau, buenos días! Viernes, y vengo con el bigote tieso de la emoción. Hoy hay una vitamina de las de toda la vida salvando a niños de verdad, ADN humano escondido miles de años en las paredes de unas cuevas, una galaxia tan «limpia» que parece recién salida del Big Bang… y una sopa de ajo para cenar calentito. ¿Te lo cuento? Pues coge el café y vamos allá.",
+  "secciones": [
+   {
+    "color": "--salud",
+    "id": "salud",
+    "sub": "Cosas buenas para tu cuerpo (y tu cabeza)",
+    "titulo": "Salud",
+    "noticias": [
+     {
+      "t": "Una vitamina de toda la vida, al rescate de niños con una enfermedad rarísima",
+      "p": [
+       "Vale, esto es de las que alegran el día. Hay un trastorno genético rarísimo, la deficiencia de NAXD, que convierte una simple fiebre en un peligro serio: a estos niños una infección les puede desatar crisis en el sistema nervioso o en el corazón. Da miedo, ¿verdad?",
+       "Pues atento. Un equipo del Murdoch Children's Research Institute (Australia) y del Centro de Biomedicina de Sistemas de Luxemburgo siguió a nueve niños con la enfermedad. ¿Y qué pasó? Los cuatro que tomaron dosis altas de niacina, o sea, vitamina B3, salieron adelante de sus episodios de fiebre e infección. Algo tan sencillo como una vitamina. Lo publica el Journal of Inherited Metabolic Disease."
+      ],
+      "nota": "Ojo: son solo nueve casos y no es un ensayo controlado. Y las dosis altas de vitaminas las manda siempre el médico: nada de experimentos en casa.",
+      "img": {
+       "src": "img/vitaminas.jpg",
+       "alt": "Pastillas y cápsulas de vitaminas en un cuenco",
+       "cred": "bradley j (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/76137270@N00/3524151027"
+      },
+      "f": "ScienceDaily (Murdoch Children's Research Institute), 17 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm"
+     },
+     {
+      "t": "La mejor inversión de la historia: cada dólar en vacunas de la COVID devolvió hasta 809",
+      "p": [
+       "Si te dicen «metes un euro y te devuelven 809», piensas que es un timo. Pues no: es lo que calcula un estudio sobre las vacunas contra la COVID-19. Lo firman la Universidad de Nueva York, la Escuela de Higiene y Medicina Tropical de Londres y el Imperial College, con datos de 173 países.",
+       "Las cuentas: desarrollar y repartir las vacunas costó unos 79.400 millones de dólares en el primer año. ¿Y lo que nos ahorramos en gasto sanitario y en trabajo que no se perdió? Entre 59,70 y 809 dólares por cada dólar, según cómo se calcule. Y los que más se ahorraron, en proporción a su tamaño, fueron los países con menos ingresos. Sale en PLOS Medicine."
+      ],
+      "nota": "Ojo: es una estimación con modelos económicos y solo mira el primer año (de diciembre de 2020 a diciembre de 2021).",
+      "img": {
+       "src": "img/vacuna-covid.jpg",
+       "alt": "Una mano carga una jeringa desde un vial de vacuna contra la COVID-19",
+       "cred": "Eneas (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/99479626@N00/51391737434"
+      },
+      "f": "ScienceDaily (Universidad de Nueva York), 16 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm"
+     },
+     {
+      "t": "Las bacterias tienen una «puerta trasera»… y por ahí podrían colarse los antibióticos",
+      "p": [
+       "Imagina que en tu casa la puerta por la que entra la compra es la misma por la que se cuela el ladrón. Eso le pasa a la bacteria del cólera. Investigadores de la Universidad de Umeå (Suecia) han visto que deja entrar el arseniato, una forma tóxica del arsénico, por la misma «puerta» que usa para comer. Se llama GlpT.",
+       "Si quitas esa puerta, dentro entra unas 100 veces menos veneno. ¿Y lo mejor? Por GlpT también se cuela la fosfomicina, un antibiótico. Y las bacterias la cierran más cuando están muy apiñadas. Si aprendemos a mantenerla abierta, los antibióticos podrían entrar mejor. Jugada maestra. Lo publica Science Advances."
+      ],
+      "nota": "Ojo: es un estudio de laboratorio con bacterias. Los propios autores dicen que falta mucho antes de hablar de tratamientos.",
+      "img": {
+       "src": "img/placa-bacterias.jpg",
+       "alt": "Placa de cultivo con dos tipos de bacterias Vibrio sobre un medio verde y amarillo",
+       "cred": "Chainwit. (Wikimedia Commons), CC BY-SA 4.0",
+       "link": "https://commons.wikimedia.org/w/index.php?curid=95217900"
+      },
+      "f": "ScienceDaily (Universidad de Umeå), 16 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm"
+     }
+    ]
+   },
+   {
+    "color": "--inv",
+    "id": "investigacion",
+    "sub": "Ciencia que te deja con la boca abierta",
+    "titulo": "Investigación",
+    "noticias": [
+     {
+      "t": "Las paredes de las cuevas guardaban un secreto: ADN humano de hace miles de años",
+      "p": [
+       "¿Te imaginas que una pared te contara quién pasó por allí hace miles de años? Pues algo así. Un equipo del Instituto Max Planck de Antropología Evolutiva (Alemania) y del proyecto First Art, con científicos de España y Portugal, ha rascado (con mucho cuidado, eh) paredes de 11 cuevas con arte rupestre, como Altamira y El Covarón, en España, y Escoural, en Portugal.",
+       "De 54 muestras, 5 tenían ADN humano antiguo auténtico. Es la primera vez que se demuestra que nuestro ADN puede aguantar miles de años pegado a la roca. ¿Y quién andaba por El Covarón? Gente emparentada con los cazadores-recolectores del oeste de Europa. Como gato, respeto mucho a quien deja su marca en las paredes. Sale en Nature Communications."
+      ],
+      "nota": "Ojo: ese ADN no dice quién pintó las obras, solo que hubo personas allí.",
+      "img": {
+       "src": "img/pinturas-cueva.jpg",
+       "alt": "Bisonte rojo pintado en el techo de una cueva, al estilo de Altamira (imagen ilustrativa)",
+       "cred": "GOC53 (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/30659367@N00/8976341639"
+      },
+      "f": "ScienceDaily (Instituto Max Planck de Antropología Evolutiva), 16 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+     },
+     {
+      "t": "Un bicho del Ártico que come como un animal y atrapa CO₂ como una planta",
+      "p": [
+       "¡Miau, qué bicho más raro! Y me encanta. En el mar de Beaufort, en pleno océano Ártico, vive una bacteria llamada Porticoccus arcticus que parece no haberse decidido entre ser animal o planta. La han estudiado en la Universidad Concordia (Canadá) con la Universidad Heriot-Watt (Escocia).",
+       "Según sus genes, puede usar acetona para atrapar dióxido de carbono y meterlo en sus propias moléculas. Y encima sabe aprovechar la luz como fuente de energía. Lo tiene todo. En algunas muestras era hasta el 9 % de todas las bacterias, o sea, que no es precisamente una rareza. Entender a estos bichos ayuda a saber cómo se mueve el carbono en un océano que está cambiando. Lo publica Nature Communications."
+      ],
+      "nota": "Ojo: estas habilidades se deducen de su ADN; todavía no se han visto en acción en el laboratorio.",
+      "img": {
+       "src": "img/hielo-artico.jpg",
+       "alt": "Placas de hielo flotando sobre el mar en el océano Ártico",
+       "cred": "NASA ICE (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/59345957@N05/5977178606"
+      },
+      "f": "ScienceDaily (Universidad Concordia), 17 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+     },
+     {
+      "t": "Se llaman «gusanos pene» (sí, de verdad) y su ADN casi no ha cambiado en 450 millones de años",
+      "p": [
+       "Sé lo que estás pensando. Y sí, se llaman así por su forma: «gusanos pene», o priapúlidos para quedar fino. Viven en el fondo del mar y ya aparecen en fósiles de hace unos 540 millones de años. Un equipo de la Universidad Queen Mary de Londres ha leído por primera vez su genoma cromosoma a cromosoma, en dos especies de aguas suecas.",
+       "Y aquí viene lo fuerte: aunque esas dos especies se separaron hace unos 450 millones de años, ocho cromosomas de una encajan directamente con los de la otra. Su ADN ha cambiado poquísimo, nada que ver con el de los insectos. Vamos, que son como una cápsula del tiempo de los primeros animales. Lo publica Nature."
+      ],
+      "img": {
+       "src": "img/priapulido.jpg",
+       "alt": "Gusano priapúlido Priapulus caudatus sobre el fondo marino",
+       "cred": "Bernard Picton (Wikimedia Commons), CC BY 4.0",
+       "link": "https://commons.wikimedia.org/w/index.php?curid=130956522"
+      },
+      "f": "ScienceDaily (Universidad Queen Mary de Londres), 17 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+     }
+    ]
+   },
+   {
+    "color": "--esp",
+    "id": "espacio",
+    "sub": "Mirando hacia arriba (y hacia atrás en el tiempo)",
+    "titulo": "Espacio",
+    "noticias": [
+     {
+      "t": "Encuentran por casualidad la galaxia más «pura» del universo",
+      "p": [
+       "Esta me ha puesto los pelos de punta. Astrónomos del Instituto Max Planck de Astronomía y la Universidad de Heidelberg (Alemania), con un equipo internacional, estaban mirando otra cosa con el telescopio Gemini Sur, en Chile… y se toparon con una galaxia diminuta hecha casi solo de hidrógeno y helio. Los ingredientes que dejó el Big Bang, sin apenas mezclar.",
+       "Se llama UMP-DLA-1 y la vemos como era cuando el universo tenía unos 1.100 millones de años. Tiene menos de 10.000 estrellas (la Vía Láctea tiene más de 100.000 millones) y unas 11.000 veces menos carbono que el sistema solar. Es la galaxia con menos elementos pesados medida nunca. ¿Cómo la vieron? Porque su gas se cruzaba con la luz de un cuásar lejano. Suerte cósmica. Lo publica Nature."
+      ],
+      "img": {
+       "src": "img/telescopio-gemini.jpg",
+       "alt": "Cúpula del telescopio Gemini Norte al anochecer, gemelo del Gemini Sur (imagen ilustrativa)",
+       "cred": "brewbooks (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/93452909@N00/2400341372"
+      },
+      "f": "ScienceDaily (AURA / Observatorio Gemini), 17 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+     },
+     {
+      "t": "Una sonda de la NASA mira la Tierra como si fuera un planeta extraterrestre",
+      "p": [
+       "Imagina ver tu casa desde 16 millones de kilómetros. Eso hizo la sonda OSIRIS-APEX de la NASA, que va de camino al asteroide Apophis: al pasar cerca, se dio la vuelta y estudió la Tierra como si fuera un planeta de otra estrella.",
+       "¿Y qué vio? El destello del sol rebotando en nuestros océanos. Ese brillo es la pista que buscan los astrónomos: si algún día lo ven en un planeta lejano, podría significar agua líquida. O sea, que nos hemos usado a nosotros mismos de chuleta para buscar otros mundos habitables. Servirá para preparar el futuro telescopio Habitable Worlds Observatory. Lo publica Nature."
+      ],
+      "img": {
+       "src": "img/osiris-apex-tierra.jpg",
+       "alt": "La Tierra vista desde el espacio, con nubes sobre América (imagen ilustrativa, no es de la sonda)",
+       "cred": "NASA Goddard Space Flight Center (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/35278629@N08/4442496969"
+      },
+      "f": "NASA, 16 de diciembre de 2026",
+      "u": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+     },
+     {
+      "t": "El Hubble vuelve al «lugar del crimen» para medir mejor el universo",
+      "p": [
+       "El Hubble ha fotografiado de canto la galaxia espiral ESO 480-G11, donde estalló una supernova llamada SN 2023ono. ¿Una foto bonita más? Pues no, tiene truco.",
+       "Volver cuando la explosión ya se ha apagado es como hacer la foto del «antes y después»: así los astrónomos restan la luz de la galaxia y ven el color real de la supernova. Forma parte de un programa que estudia 100 supernovas de tipo Ia, que funcionan como faros cósmicos para medir distancias y a qué velocidad se expande el universo. Ahí es nada."
+      ],
+      "img": {
+       "src": "img/hubble-supernova.jpg",
+       "alt": "Galaxia espiral vista de canto, como una línea brillante sobre el fondo negro",
+       "cred": "NASA, ESA, STScI, R. Foley (UCSC); A. Pagan (STScI)",
+       "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+      },
+      "f": "NASA, 16 de diciembre de 2026",
+      "u": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+     }
+    ]
+   },
+   {
+    "color": "--coc",
+    "id": "cocina",
+    "sub": "Una buena noticia y una receta para chuparse los bigotes",
+    "titulo": "Cocina",
+    "noticias": [
+     {
+      "t": "Mil millones de dólares para llenar despensas: el regalo de Navidad más grande",
+      "p": [
+       "Esto sí que es repartir. La filántropa MacKenzie Scott ha donado 1.000 millones de dólares a Feeding America, la gran red de bancos de alimentos de Estados Unidos, y otros 75 millones a la propia organización. Es su mayor donación conocida hasta ahora.",
+       "El dinero va a más de 250 bancos de alimentos y, desde ahí, a despensas y comedores. ¿Lo mejor? No lleva condiciones: cada uno lo usa donde más falta hace. Solo City Harvest, en Nueva York, recibirá 8,5 millones. Se anunció el 15 de diciembre."
+      ],
+      "img": {
+       "src": "img/voluntarios-oregon.jpg",
+       "alt": "Grupo de voluntarios posando en el banco de alimentos de Oregón (EE. UU.)",
+       "cred": "RonWyden (Flickr), dominio público",
+       "link": "https://www.flickr.com/photos/62730438@N08/9424886436"
+      },
+      "f": "KTAR News, 15 de diciembre de 2026",
+      "u": "https://ktar.com/national-news/mackenzie-scott-gifts-1-billion-to-feeding-americas-hunger-relief-network"
+     },
+     {
+      "t": "Cúcuta salva 1,9 millones de kilos de comida de la basura",
+      "p": [
+       "Esto me encanta. En Cúcuta (Colombia), el Banco de Alimentos de la diócesis ha rescatado este año más de 1,9 millones de kilos de comida en buen estado que iban a perderse. Y no se queda en el almacén: llega cada mes a más de 15.000 personas de la ciudad y de otros pueblos de Norte de Santander.",
+       "Reparte paquetes de comida, sirve 530 desayunos al día y su campaña Mercatón juntó 65.000 kilos para más de 5.000 familias. Encima, mandó ayuda tras los terremotos de este año. Y el que viene cumple 25 años. Como gato, apruebo todo lo que evite tirar comida."
+      ],
+      "img": {
+       "src": "img/reparto-alimentos.jpg",
+       "alt": "Contenedores llenos de latas de comida donadas",
+       "cred": "Innov8social (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/44313045@N08/6343198949"
+      },
+      "f": "La Opinión (Cúcuta), 14 de diciembre de 2026",
+      "u": "https://laopinion.co/cucuta/banco-de-alimentos-de-cucuta-rescato-mas-de-19-millones-de-kilos-de-comida-en-2026"
+     }
+    ],
+    "receta": {
+     "t": "Receta del día: sopa de ajo",
+     "meta": "Fácil · 4 personas · 35 minutos",
+     "ing": [
+      "3 dientes de ajo picados",
+      "100 g de pan en rebanadas",
+      "1 cucharada de pimentón",
+      "50 ml de aceite de oliva",
+      "2 huevos",
+      "1 litro de agua caliente",
+      "Sal"
+     ],
+     "pasos": [
+      "Sofríe el ajo con el aceite en una cazuela de barro.",
+      "Antes de que el ajo se dore (¡ojo, que se quema en un suspiro!), añade el pan y espolvorea el pimentón por encima.",
+      "Echa el agua caliente y la sal.",
+      "Deja que cueza a fuego suave unos 15 minutos.",
+      "Justo antes de servir, bate los huevos y añádelos poco a poco, removiendo, para que cuajen en la sopa. Y a la mesa."
+     ],
+     "extra": "La sopa de las abuelas: cuatro cosas que tienes en casa, cero complicaciones y un calorcito que te reconcilia con diciembre. Si te sobra pan duro, este es su destino.",
+     "img": {
+      "src": "img/sopa-ajo.jpg",
+      "alt": "Sopa de ajo con huevo en una cazuela de barro",
+      "cred": "Coralma* (Wikimedia Commons), CC0",
+      "link": "https://commons.wikimedia.org/w/index.php?curid=132082675"
+     },
+     "f": "Basada en la receta de Spain.info (Turespaña)",
+     "u": "https://www.spain.info/es/receta/sopa-ajo/"
+    }
+   }
+  ]
+ },
  {
   "fecha": "jueves, 17 de diciembre de 2026",
   "id": "2026-12-17",
@@ -1060,7 +1299,7 @@ function pintar() {
   $('numero').textContent = 'Nº ' + ED.numero;
   $('nav').innerHTML = ED.secciones.map(s => `<a href="#${esc(s.id)}" style="color:var(${s.color})">${esc(s.titulo)}</a>`).join('') + `<a href="#fuentes">Fuentes</a><a href="#suscribe">Suscríbete</a><a href="#archivo">Archivo</a>`;
   $('edicion').innerHTML = `<p class="intro"${k('intro')}>${esc(ED.intro)}</p>` + ED.secciones.map((s, si) =>
-    `<section class="sec" id="${esc(s.id)}" style="--c:var(${s.color})"><h2>${esc(s.titulo)}</h2><p class="sub">${esc(s.sub)}</p>${s.noticias.map((n, ni) => noticia(n, `secciones.${si}.noticias.${ni}`)).join('')}${s.receta ? receta(s.receta, `secciones.${si}.receta`) : ''}</section>`).join('');
+    `<section class="sec" id="${esc(s.id)}" style="--c:var(${s.color})"><h2>${esc(s.titulo)}</h2><p class="sub">${esc(s.sub)}</p>${s.aviso ? `<p class="nota"${k(`secciones.${si}.aviso`)}>${esc(s.aviso)}</p>` : ''}${s.noticias.map((n, ni) => noticia(n, `secciones.${si}.noticias.${ni}`)).join('')}${s.receta ? receta(s.receta, `secciones.${si}.receta`) : ''}</section>`).join('');
   $('fuentes').innerHTML = fuentes(ED);
   $('lista').innerHTML = EDICIONES.map(e =>
     `<li><a href="#e-${esc(e.id)}"${e.id === ED.id ? ' aria-current="page"' : ''}>${esc(e.fecha)}<span>Nº ${e.numero}</span></a></li>`).join('');
