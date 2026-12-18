@@ -1,0 +1,8 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Enviar</title><p id="s">Enviando…</p>
+<script>
+(async()=>{const f=new URLSearchParams(location.search).get('f')||'';
+if(!/^[\w.-]+\.(mp4|png|jpg)$/.test(f)||!window.opener){document.getElementById('s').textContent='Nada que enviar';return;}
+const b=await (await fetch('/instagram/'+f)).arrayBuffer();
+for(const o of ['https://www.instagram.com','https://business.facebook.com','https://studio.youtube.com']){try{window.opener.postMessage({buf:b.slice(0),name:f},o);}catch(e){}}
+document.getElementById('s').textContent='Enviado';setTimeout(()=>window.close(),1500);})();
+</script>
