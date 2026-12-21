@@ -370,6 +370,296 @@ body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)
 {
 const EDICIONES = [
  {
+  "fecha": "lunes, 21 de diciembre de 2026",
+  "id": "2026-12-21",
+  "numero": 7,
+  "intro": "¡Miau, buenos días! Lunes, sí, pero lunes con premio: hoy estrenamos sección de Bitcoin. Además te traigo dos moléculas que le quitan el hambre a los ratones sin marearlos, un ajo «viejo» con truco, hologramas para videollamadas, el mapa más fino de la materia invisible del universo… y unos garbanzos con espinacas para entrar en calor. ¿Empezamos?",
+  "secciones": [
+   {
+    "color": "--salud",
+    "id": "salud",
+    "titulo": "Salud",
+    "sub": "Cosas buenas para tu cuerpo (y tu cabeza)",
+    "noticias": [
+     {
+      "t": "¿Un primo del Ozempic sin náuseas? Dos moléculas del propio cuerpo quitan el hambre a los ratones",
+      "p": [
+       "Imagina un freno de mano para el apetito que tu cuerpo ya fabrica de serie. Un equipo de la Universidad de Stanford, liderado por Katrin Svensson, ha encontrado dos pequeñas proteínas, BRP y BRP3, que hacen justo eso. Para dar con ellas, un algoritmo repasó los unos 20.000 genes humanos que fabrican proteínas y predijo más de 2.600 candidatos. Probaron 100.",
+       "¿Y qué pasó? Una dosis de BRP antes de comer redujo lo que comían ratones y minicerdos hasta un 50 % durante la hora siguiente. Ratones obesos tratados 14 días perdieron unos 3 gramos, casi todo grasa, mientras los no tratados ganaban 3. ¿Y lo mejor? Los ratones no mostraron señales de náusea, el gran «pero» de fármacos como la semaglutida (Ozempic). Lo publican Nature (BRP) y Cell (BRP3)."
+      ],
+      "nota": "Ojo: todo son pruebas en animales. No se sabe si funciona ni si es seguro en personas, y algunos autores tienen patentes sobre estas moléculas. Una empresa quiere llevar BRP a ensayos en humanos.",
+      "img": {
+       "src": "img/raton-lab.jpg",
+       "alt": "Un ratón de laboratorio en una mano con guante azul (imagen ilustrativa)",
+       "cred": "theglobalpanorama (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/121483302@N02/13924249304"
+      },
+      "f": "ScienceDaily (Stanford Medicine), 20 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
+     },
+     {
+      "t": "El ajo «envejecido» esconde un compuesto que devolvió fuerza a ratones mayores",
+      "p": [
+       "¿Sabías que hay un ajo que se deja madurar durante meses? Es el extracto de ajo envejecido, y dentro lleva un compuesto con nombre de trabalenguas: S-1-propenil-L-cisteína (S1PC, para los amigos). Un equipo del Instituto de Investigación sobre el Envejecimiento Productivo de Tokio quiso ver qué hacía en el cuerpo.",
+       "En ratones mayores, tomarlo durante mucho tiempo bajó su «fragilidad», les dio más fuerza muscular y les recuperó la temperatura corporal. El truco va en cadena: el compuesto «despierta» a la grasa, que manda unos paquetitos al cerebro, y el cerebro avisa a los músculos. En personas, de momento, solo vieron que sube en sangre una de las piezas de esa cadena. Ahí es nada para un diente de ajo. Lo publica Cell Metabolism."
+      ],
+      "nota": "Ojo: los efectos en la fuerza son en ratones. En personas solo se midió un marcador en sangre, no la fuerza ni la salud. El estudio lo financió en parte una empresa que vende extracto de ajo envejecido.",
+      "img": {
+       "src": "img/ajos.jpg",
+       "alt": "Cabezas de ajo blancas amontonadas (imagen ilustrativa)",
+       "cred": "Image Catalog (Flickr), dominio público (CC0)",
+       "link": "https://www.flickr.com/photos/132795455@N08/17665945114"
+      },
+      "f": "ScienceDaily (Institute for Research on Productive Aging), 19 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm"
+     },
+     {
+      "t": "Cambia tres ingredientes del plato y come más sano… y hasta un 34 % más barato",
+      "p": [
+       "¿Comer mejor sin pagar más? Suena a anuncio, pero lo dice la ciencia. Un equipo de la Universidad de California en Davis analizó más de 135.000 comidas reales de 55.228 adultos de Estados Unidos y entrenó una inteligencia artificial para proponer pequeños cambios en cada plato.",
+       "Con cambiar solo de uno a tres ingredientes, la calidad nutricional subió alrededor de un 10 % y el coste estimado bajó entre un 22 % y un 34 %. ¿Los cambios estrella? Más verduras y legumbres, y menos procesados y sal. Vamos, lo de la abuela, pero calculado por un ordenador. Como gato, apruebo cualquier plan que ahorre para pienso. Lo publica PLOS Digital Health."
+      ],
+      "nota": "Ojo: es un cálculo por ordenador con datos de Estados Unidos. Los autores avisan de que el sistema todavía no se ha probado con personas reales.",
+      "img": {
+       "src": "img/mercado-verduras.jpg",
+       "alt": "Calabazas en un campo de cultivo (imagen ilustrativa)",
+       "cred": "Kelowna09 (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/43093203@N07/3969429023"
+      },
+      "f": "ScienceDaily (PLOS), 19 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm"
+     }
+    ]
+   },
+   {
+    "color": "--inv",
+    "id": "investigacion",
+    "titulo": "Investigación",
+    "sub": "Ciencia que te deja con la boca abierta",
+    "noticias": [
+     {
+      "t": "Videollamadas en 3D de verdad: un equipo coreano «atrapa» la luz y la reproduce como un holograma",
+      "p": [
+       "¿Te imaginas hablar con tu madre por videollamada y que aparezca en 3D, como en las películas de ciencia ficción? Un equipo del KAIST (Corea del Sur), dirigido por YongKeun Park, ha dado un paso en esa dirección. En vez de recrear la escena con un ordenador, captan directamente la «forma» de la luz que sale de ella.",
+       "El truco: una lámina especial convierte la luz en un patrón de motitas, un programa lo descifra a partir de una sola imagen y otro aparato la vuelve a proyectar como un campo de luz en 3D. Va a unas 28 imágenes por segundo y con un retraso de unos 50 milisegundos, más rápido que un parpadeo. Y puedes enfocar a distintas profundidades. Ciencia de película. Lo publica Opto-Electronic Advances."
+      ],
+      "nota": "Ojo: es un prototipo de laboratorio. De momento funciona solo con luz verde de un láser, con algo de «ruido» en la imagen, y el equipo es grande. Falta mucho para tenerlo en el móvil.",
+      "img": {
+       "src": "img/holograma.jpg",
+       "alt": "Holograma iluminado con luz roja en el Museo del MIT (imagen ilustrativa)",
+       "cred": "ToastyKen (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/24226200@N00/3583380063"
+      },
+      "f": "ScienceDaily (Opto-Electronic Journals Group), 19 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm"
+     },
+     {
+      "t": "Pillados in fraganti: así se rompen los «químicos eternos» en el fuego",
+      "p": [
+       "Los PFAS son unos compuestos que se usan en sartenes antiadherentes, ropa impermeable o espumas antiincendios. Los llaman «químicos eternos» porque casi no se degradan y se acumulan en el agua y en el cuerpo. Se sabe que el calor los puede romper, pero lo que pasa por el camino era una caja negra.",
+       "Un equipo del Instituto de Tecnología de Nueva Jersey y la Universidad de Misuri puso un medidor muy fino pegado a una llama y logró «fotografiar» las piezas que se forman y desaparecen en un instante mientras los PFAS se deshacen. Así confirmaron varias rutas de ruptura. ¿Y lo mejor? Añadir agua oxigenada durante el calentamiento mejoró parte del proceso. Conocer al enemigo es media victoria. Lo publica Nature Communications."
+      ],
+      "nota": "Ojo: entender cómo empiezan a romperse no garantiza que se destruyan del todo. No se sabe aún adónde va a parar el flúor, y lo del agua oxigenada es una primera pista.",
+      "img": {
+       "src": "img/llama-bunsen.jpg",
+       "alt": "Llama azul y naranja de un quemador de laboratorio (imagen ilustrativa)",
+       "cred": "jasonwoodhead23 (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/80365963@N00/45641825411"
+      },
+      "f": "ScienceDaily (New Jersey Institute of Technology), 20 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
+     },
+     {
+      "t": "Un invento de 1954 y un diamante, al rescate de los ordenadores cuánticos",
+      "p": [
+       "Antes del láser existió el máser, su hermano mayor de microondas, inventado en 1954. Durante décadas fue casi una curiosidad de museo. Pues un equipo del Instituto de Ciencia y Tecnología de Okinawa (Japón), dirigido por Yuimaru Kubo, lo ha resucitado con un diamante.",
+       "Su máser usa pequeñas impurezas de nitrógeno dentro del diamante para amplificar señales de microondas muy débiles más de 1.000 veces, metiendo muy poquito «ruido». Es justo lo que necesitan los ordenadores cuánticos para leer sus cúbits, que hablan en susurros. Y aguanta campos magnéticos, algo que a otros amplificadores les sienta fatal. Reciclaje de lujo. Lo publica Nature Communications."
+      ],
+      "nota": "Ojo: funciona a temperaturas cercanas al cero absoluto y todavía está en desarrollo; no se ha probado aún dentro de un ordenador cuántico.",
+      "img": {
+       "src": "img/diamante-bruto.jpg",
+       "alt": "Diamante en bruto de color marrón claro cortado por la mitad (imagen ilustrativa)",
+       "cred": "AnnSophieQ (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/141281588@N05/52106544290"
+      },
+      "f": "ScienceDaily (OIST), 19 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm"
+     }
+    ]
+   },
+   {
+    "color": "--esp",
+    "id": "espacio",
+    "titulo": "Espacio",
+    "sub": "Mirando hacia arriba (y hacia lo invisible)",
+    "noticias": [
+     {
+      "t": "Un telescopio en el Polo Sur dibuja el mapa más fino de la materia que no se ve",
+      "p": [
+       "¿Cómo se hace un mapa de algo invisible? Mirando cómo dobla la luz. El Telescopio del Polo Sur estudia la luz más antigua del universo, la que quedó del Big Bang, y mide cómo la tuerce la gravedad de toda la materia que encuentra por el camino, incluida la materia oscura.",
+       "Con datos de 2019 y 2020 que cubren unos 1.500 grados cuadrados de cielo, un equipo de 30 instituciones, con Yuuki Omori (Universidad de Chicago) a la cabeza, ha hecho el mapa de este tipo más profundo y sensible hasta ahora. Y cuadra con lo que vieron el satélite Planck y otro telescopio en Chile. Buena señal: el universo no nos está tomando el pelo. Lo cuenta el Laboratorio Nacional de Argonne."
+      ],
+      "nota": "Ojo: el estudio está publicado como prepublicación (arXiv) y la nota no aclara si ya ha pasado revisión por otros científicos.",
+      "img": {
+       "src": "img/telescopio-polo-sur.jpg",
+       "alt": "El Telescopio del Polo Sur sobre la nieve de la Antártida",
+       "cred": "eliduke (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/80547277@N00/5673687236"
+      },
+      "f": "ScienceDaily (Argonne National Laboratory), 19 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
+     },
+     {
+      "t": "Marte tuvo más de una docena de «hogares» para la vida… y quizá queda algún rincón",
+      "p": [
+       "Ríos, lagos, aguas subterráneas… Marte no siempre fue el desierto oxidado que vemos hoy. Bethany Ehlmann (Universidad de Colorado en Boulder) y Robin Wordsworth (Harvard) han juntado datos de sondas, robots, laboratorio y ordenador, y cuentan más de una docena de ambientes donde la vida podría haber prosperado durante al menos sus primeros 2.000 millones de años.",
+       "¿El secreto? Marte se balancea mucho más que la Tierra: su eje cambia hasta 10-15 grados, frente a solo uno en nuestro planeta. Eso le cambiaba el clima y en épocas inclinadas podía haber ríos como los pequeños ríos del oeste de Estados Unidos. Incluso pudo derretirse nieve hace solo 500.000 años. Lo publica Science."
+      ],
+      "nota": "Ojo: es una revisión de estudios, no un descubrimiento de vida. Que hoy quede algún rincón habitable es solo una posibilidad que habrá que medir allí.",
+      "img": {
+       "src": "img/jezero-abanico.jpg",
+       "alt": "Abanico de sedimentos del antiguo delta del cráter Jezero, en Marte",
+       "cred": "Kevin M. Gill (Flickr), con datos de la NASA, CC BY 2.0",
+       "link": "https://www.flickr.com/photos/53460575@N03/31987964564"
+      },
+      "f": "ScienceDaily (Universidad de Colorado en Boulder), 19 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
+     },
+     {
+      "t": "La NASA quiere aprender a guardar oxígeno en el espacio como en una nevera",
+      "p": [
+       "Imagina una gasolinera en mitad del espacio para repostar de camino a la Luna o a Marte. Para eso hay que saber guardar el combustible, y el oxígeno líquido es muy delicado: tiene que estar a unos 184 grados bajo cero o se evapora.",
+       "Para practicar, la misión LOXSAT, de la empresa Eta Space con apoyo de la NASA, despegará a finales de diciembre en un cohete Electron de Rocket Lab desde Nueva Zelanda. Durante nueve meses en órbita probará a enfriarlo y aislarlo, y a moverlo de un sitio a otro con una bomba, con helio o calentando el depósito. Y llevará una cámara dentro para ver cómo se porta el líquido. Lo cuenta la NASA."
+      ],
+      "nota": "Ojo: la misión aún no ha despegado; la fecha exacta puede cambiar.",
+      "img": {
+       "src": "img/lanzamiento-cohete.jpg",
+       "alt": "Despegue nocturno de un cohete Atlas V de la NASA (imagen ilustrativa, no es el cohete de LOXSAT)",
+       "cred": "NASA Goddard (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/24662369@N07/8432927078"
+      },
+      "f": "NASA, 18 de diciembre de 2026",
+      "u": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+     }
+    ]
+   },
+   {
+    "color": "--btc",
+    "id": "bitcoin",
+    "titulo": "Bitcoin",
+    "sub": "Las buenas noticias de la semana · cada lunes",
+    "aviso": "Información, no recomendación de inversión.",
+    "noticias": [
+     {
+      "t": "Bitcoin se prepara para los ordenadores cuánticos (y escucha a su comunidad)",
+      "p": [
+       "¿Y si un día un ordenador cuántico pudiera romper los candados de Bitcoin? Todavía no existe, pero un grupo de desarrolladores, entre ellos Matt Corallo, no quiere que les pille con el pie cambiado. Su propuesta se llama Waystone y añade un nuevo tipo de «cerradura» que admite firmas pensadas para resistir a los ordenadores cuánticos.",
+       "Lo bonito es cómo ha cambiado: la primera versión, del 8 de diciembre, incluía un mecanismo automático que a mucha gente no le gustó. Tras las críticas, el 17 de diciembre publicaron una versión revisada sin él. Como dijo Corallo, un cambio así no llega a ningún sitio sin consenso. Así se hacen las cosas."
+      ],
+      "nota": "Ojo: es solo una propuesta. No tiene fecha y necesita el apoyo amplio de la comunidad para hacerse realidad.",
+      "img": {
+       "src": "img/bitcoin-moneda.jpg",
+       "alt": "Moneda física dorada con el símbolo de Bitcoin (imagen ilustrativa)",
+       "cred": "antanacoins (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/105644709@N08/10305978055"
+      },
+      "f": "The Block, 17 de diciembre de 2026",
+      "u": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+     },
+     {
+      "t": "La red de pagos rápidos de Bitcoin estrena «kit de rescate» y parches de seguridad",
+      "p": [
+       "La red Lightning es la vía rápida de Bitcoin: pagos casi al instante y muy baratos. Una de las herramientas para montar un «nodo» de esa red, Core Lightning, publicó el 15 de diciembre su versión 26.12, con más de 800 cambios desde junio.",
+       "¿Qué trae? Arreglos de fallos de seguridad importantes, una herramienta nueva para recuperar algunos fondos si se pierden los datos de un canal y mejoras para que los pagos encuentren mejor el camino. El gato lo resume así: actualizar el software es como ponerse la vacuna de la gripe."
+      ],
+      "nota": "Ojo: es una mejora técnica para quien gestiona su propio nodo; el proyecto recomienda actualizar cuanto antes.",
+      "img": {
+       "src": "img/bitcoin-lightning.jpg",
+       "alt": "Monedas de Bitcoin con un rayo sobre fondo de circuitos (imagen ilustrativa)",
+       "cred": "btckeychain (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/100239928@N08/46821274482"
+      },
+      "f": "TokenPost, 15 de diciembre de 2026",
+      "u": "https://www.tokenpost.com/news/technology/76080"
+     }
+    ]
+   },
+   {
+    "color": "--coc",
+    "id": "cocina",
+    "titulo": "Cocina",
+    "sub": "Una buena noticia y una receta para chuparse los bigotes",
+    "noticias": [
+     {
+      "t": "Una cena de Navidad para mil personas, 500 voluntarios y una regla: cenar «con», no «para»",
+      "p": [
+       "¿Te imaginas una cena de Navidad para mil personas? Esa era la idea para anoche en el Mirador de Cuatro Vientos, en Madrid: la 14.ª edición de «Te invito a cenar», una cena para personas en situación vulnerable, con 500 voluntarios.",
+       "La comida llegó sobre todo gracias a una gran donación de Mercamadrid, y cada voluntario pone además 20 euros. Su organizador, Jesús Ángel Pindado, lo resume en una frase que nos ha robado el corazón: «No es una cena para, sino una cena con». Es decir: se sientan todos juntos a la mesa. Así, sí."
+      ],
+      "img": {
+       "src": "img/cena-solidaria.jpg",
+       "alt": "Comensales en las mesas de una cena solidaria (imagen ilustrativa)",
+       "cred": "Iglesia en Valladolid (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/39359649@N02/37860427914"
+      },
+      "f": "Infobae (EFE), 20 de diciembre de 2026",
+      "u": "https://www.infobae.com/espana/agencias/2026/12/20/la-cadena-alimentaria-exhibe-su-cara-mas-solidaria-en-navidad-con-cenas-y-donaciones/"
+     },
+     {
+      "t": "La comida que iba a la basura vuelve como platos listos para calentar",
+      "p": [
+       "Table to Table, la mayor organización de rescate de alimentos de Nueva Jersey (EE. UU.), ha presentado Full Circle Kitchen: una cocina que convierte comida rescatada, sobrante de cosechas y productos locales en platos preparados para familias que pasan apuros.",
+       "Arranca con 100 platos al mes y quiere llegar a unos 200 a finales de 2027, con ayuda de 131.250 dólares del estado y varias organizaciones locales. Como dice su directora, Heather Thompson, la buena comida no debería tirarse mientras los vecinos pasan hambre. Aprobado con matrícula."
+      ],
+      "img": {
+       "src": "img/voluntarios-comida.jpg",
+       "alt": "Camión de reparto de un banco de alimentos aparcado en la calle (imagen ilustrativa)",
+       "cred": "Walmart Corporate (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/50128414@N05/5349389704"
+      },
+      "f": "ROI-NJ, 17 de diciembre de 2026",
+      "u": "https://www.roi-nj.com/2026/12/17/nonprofits-associations/table-to-table-launches-full-circle-kitchen-to-turn-rescued-and-locally-sourced-food-into-nutritious-prepared-meals/"
+     }
+    ],
+    "receta": {
+     "t": "Receta del día: garbanzos con espinacas",
+     "meta": "Fácil · 4 personas · 40 minutos",
+     "ing": [
+      "500 g de garbanzos cocidos",
+      "400 g de espinacas congeladas",
+      "2 dientes de ajo",
+      "1 rebanada de pan de pueblo",
+      "1 cucharadita de comino molido",
+      "1 cucharadita de cilantro molido",
+      "1 cucharadita de pimentón dulce",
+      "Una pizca de pimienta blanca molida",
+      "60 g de tomate frito",
+      "30 g de vinagre de manzana",
+      "100 ml de agua",
+      "100 g de aceite de oliva virgen extra",
+      "Sal"
+     ],
+     "pasos": [
+      "Pon las espinacas en una olla con un poco de agua a fuego medio unos 15 minutos, hasta que se descongelen. Vigila que no se peguen. Escúrrelas bien y pícalas.",
+      "En una sartén con el aceite, dora los ajos pelados y sácalos. En el mismo aceite, fríe la rebanada de pan hasta que esté dorada y escúrrela.",
+      "Tritura los ajos, el pan, las especias, el tomate, la sal, el vinagre, el agua y la mitad del aceite hasta tener una pasta fina.",
+      "En una sartén grande, calienta el aceite que sobró y saltea las espinacas unos 2 minutos. Añade la pasta y deja 2 minutos más.",
+      "Echa los garbanzos y saltea unos 5 minutos. Prueba, corrige de sal y a la mesa."
+     ],
+     "extra": "Un clásico andaluz que cumple lo que decía el estudio de hoy: legumbre, verdura y bolsillo contento. El majado de pan y ajo es el que lo hace especial. Al día siguiente está todavía más rico (palabra de gato).",
+     "img": {
+      "src": "img/garbanzos-espinacas.jpg",
+      "alt": "Cazuela de barro con espinacas con garbanzos en un bar",
+      "cred": "Speculum Mundi (Flickr), CC BY 2.0",
+      "link": "https://www.flickr.com/photos/43175928@N05/4823770560"
+     },
+     "f": "Basada en la receta de Directo al Paladar",
+     "u": "https://www.directoalpaladar.com/recetas-vegetarianas/garbanzos-con-espinacas-receta-tradicional"
+    }
+   }
+  ]
+ },
+ {
   "fecha": "domingo, 20 de diciembre de 2026",
   "id": "2026-12-20",
   "numero": 6,
