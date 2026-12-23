@@ -370,6 +370,252 @@ body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)
 {
 const EDICIONES = [
  {
+  "fecha": "miércoles, 23 de diciembre de 2026",
+  "id": "2026-12-23",
+  "numero": 9,
+  "intro": "¡Miau, buenos días! Ya huele a Nochebuena y vengo con la cesta llena: una nave que recupera la voz a un día luz de aquí, un gusano que tira a la basura más de la mitad de su ADN (aposta), ultrasonidos contra el dolor de espalda, un cohete gigante cazado entero, bosques hundidos llenos de peces… y una compota de Navidad que perfuma toda la casa. ¿Empezamos?",
+  "secciones": [
+   {
+    "color": "--salud",
+    "id": "salud",
+    "titulo": "Salud",
+    "sub": "Cosas buenas para tu cuerpo (y tu cabeza)",
+    "noticias": [
+     {
+      "t": "¿Dolor de espalda crónico? Prueban a calmarlo con ultrasonidos, sin bisturí",
+      "p": [
+       "Imagina una lupa concentrando la luz del sol en un puntito. Pues esto es parecido, pero con ultrasonidos: atraviesan la piel y se concentran en las articulaciones pequeñas de la zona lumbar, esas que a veces dan guerra durante años. El aparato se llama Neurolyser XR, de la empresa FUSMobile.",
+       "¿Y qué pasó? En un ensayo con 80 pacientes repartidos al azar, el 53 % de los tratados respondió bien, frente al 21 % de quienes recibieron un tratamiento simulado (sin saberlo, claro). «Responder» era notar bastante menos dolor o necesitar menos opioides. No hubo efectos adversos graves. Como experto en estirar la espalda quince veces al día, me interesa. Lo publica Regional Anesthesia and Pain Medicine."
+      ],
+      "nota": "Ojo: es un ensayo pequeño y para un tipo concreto de dolor lumbar, no para cualquiera. Los datos los difunde una fundación dedicada a esta técnica, en un comunicado que cita a un cofundador de la empresa. Si te duele la espalda, consulta con tu médico.",
+      "img": {
+       "src": "img/fisio-espalda.jpg",
+       "alt": "Un fisioterapeuta examina la zona lumbar de una paciente (imagen ilustrativa, recortada)",
+       "cred": "studio57clinic (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/56267310@N02/7753091744"
+      },
+      "f": "News-Medical (Focused Ultrasound Foundation), 22 de diciembre de 2026",
+      "u": "https://www.news-medical.net/news/20261222/FDA-cleared-ultrasound-device-relieves-chronic-spinal-joint-pain-in-trial.aspx"
+     },
+     {
+      "t": "Moverse a cámara lenta para dormir mejor: el taichí apunta maneras en el párkinson",
+      "p": [
+       "¿Te has fijado en lo despacito que se mueve un gato cuando quiere? Pues el taichí y el chi kung van de eso: movimientos lentos, respiración y calma. Un equipo ha repasado 18 ensayos con personas con párkinson para ver si ayudan con lo que menos se ve: el sueño, el ánimo o la memoria.",
+       "¿El resultado? La señal más clara está en dormir mejor y en la cabeza (atención, memoria y demás). Para la depresión, la ansiedad y la calidad de vida, la ayuda parece moderada. ¿Y con el cansancio? Ahí no está nada claro. Lo publica Future Integrative Medicine."
+      ],
+      "nota": "Ojo: muchos ensayos eran pequeños, muy distintos entre sí y con bastantes abandonos. Es un complemento, no sustituye a la medicación, y para la depresión otros ejercicios funcionaron mejor.",
+      "img": {
+       "src": "img/taichi-parque.jpg",
+       "alt": "Un grupo de personas practica taichí en un parque",
+       "cred": "Ruth and Dave (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/95142644@N00/14999447716"
+      },
+      "f": "News-Medical, 22 de diciembre de 2026",
+      "u": "https://www.news-medical.net/news/20261222/Tai-Chi-and-Qigong-may-improve-sleep-in-Parkinsons-patients.aspx"
+     },
+     {
+      "t": "Buscaron donde nadie miraba… y 19 niños tienen por fin una explicación para su diabetes",
+      "p": [
+       "Imagina que pierdes las llaves y buscas siempre en el mismo cajón. Con el ADN pasa algo así: se suele mirar en los genes que fabrican proteínas, que son una parte pequeñita. Un equipo de la Universidad de Exeter (Reino Unido), con Elisa De Franco al frente, abrió los otros cajones.",
+       "¿Y qué había? Cambios en dos genes que no fabrican proteínas, RNU4ATAC y RNU6ATAC, en 19 niños que tuvieron diabetes desde bebés. Esos cambios parecen desajustar unos 800 genes más, muchos de las defensas. ¿Lo mejor? Hasta la mitad de las personas con enfermedades raras no tiene diagnóstico, y esto enseña dónde seguir buscando. Lo publica The American Journal of Human Genetics."
+      ],
+      "nota": "Ojo: es una enfermedad rarísima y el hallazgo ayuda a poner nombre, no trae todavía un tratamiento. El estudio salió en la revista este mismo año y se ha difundido ahora.",
+      "img": {
+       "src": "img/pies-bebe.jpg",
+       "alt": "Los pies de un bebé en brazos de su madre (imagen ilustrativa)",
+       "cred": "Ivan Radic (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/26344495@N05/48686826808"
+      },
+      "f": "ScienceDaily (Universidad de Exeter), 21 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
+     }
+    ]
+   },
+   {
+    "color": "--inv",
+    "id": "investigacion",
+    "titulo": "Investigación",
+    "sub": "Ciencia que te deja con la boca abierta",
+    "noticias": [
+     {
+      "t": "Este gusano tira a la basura el 61 % de su ADN. Y lo hace aposta",
+      "p": [
+       "Imagina que te dan un manual de instrucciones enorme y, nada más empezar, arrancas más de la mitad de las páginas. Eso hace Auanema rhodense, un gusano diminuto. Cuando el embrión tiene apenas 12 células, empieza a cortar su ADN por 28 sitios y a deshacerse de lo que no quiere.",
+       "¿Y no le pasa nada? Parece que no, porque es muy listo tirando: en lo que elimina está solo el 3 % de sus genes. El resto son sobre todo restos de «genes saltarines», casi siempre dormidos. Y guarda copia de seguridad: dos células conservan el manual entero para la siguiente generación. Orden y limpieza nivel Marie Kondo. Lo cuenta un equipo de la Universidad de Warwick, el Instituto Sanger y Stanford en PNAS."
+      ],
+      "nota": "Ojo: por qué lo hace sigue siendo un misterio; los investigadores solo tienen hipótesis.",
+      "img": {
+       "src": "img/adn.jpg",
+       "alt": "Detalle de una maqueta de ADN con bolas de colores (imagen ilustrativa)",
+       "cred": "GlasgowAmateur (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/65393953@N03/14017034055"
+      },
+      "f": "ScienceDaily (Universidad de Warwick), 21 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+     },
+     {
+      "t": "El mar se tragó estos bosques hace siglos… y ahora son un barrio lleno de peces",
+      "p": [
+       "¿Te imaginas bucear sobre un bosque? En el archipiélago de Bazaruto, en Mozambique, hay restos de plantas y árboles de tierra firme que el mar fue cubriendo. Se convirtieron en turba, una especie de tierra vegetal compacta de entre 300 y 5.000 años. Y ahí abajo, a solo 2 o 4 metros, hay fiesta.",
+       "Un equipo dirigido por Mario Lebrato, del centro científico de Bazaruto, comparó tres de estos arrecifes con uno de coral cercano. No tienen ni un coral vivo, pero sus peces se parecen mucho a los del vecino famoso: entre 26 y 36 especies pequeñas en cada uno, además de langostas, ostras y crías de pargo. Lo que se hunde también puede dar vida. Y tanto pescado junto… perdón, me he distraído. Lo publica Scientific Reports."
+      ],
+      "nota": "Ojo: son solo tres arrecifes y son frágiles: las tormentas y la erosión pueden romperlos. Falta medir cuánto carbono guardan.",
+      "img": {
+       "src": "img/bazaruto.jpg",
+       "alt": "Un marinero en un velero tradicional en aguas de Bazaruto, Mozambique",
+       "cred": "Tomas Forgac (Flickr), dominio público",
+       "link": "https://www.flickr.com/photos/94173538@N00/7141531199"
+      },
+      "f": "ScienceDaily (BCSS Ocean Observatory), 22 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm"
+     },
+     {
+      "t": "Un ordenador hecho con bacterias: cuanto más crecen, más «piensa»",
+      "p": [
+       "Imagina un laberinto con miles de caminos y un solo ratón para probarlos todos. Paciencia. Ahora imagina que el ratón se va duplicando por el camino. Esa es la idea de un equipo dirigido por Dan Nicolau, de la Universidad McGill (Canadá), pero con bacterias, que comen menos queso.",
+       "Convirtieron un problema matemático en una red de canales microscópicos: cada camino es una posible solución. Sueltan las bacterias, que se reparten y se multiplican, así que cada vez hay más «exploradoras» trabajando a la vez. Luego miran por dónde han pasado y leen la respuesta. Lo publica Microsystems & Nanoengineering."
+      ],
+      "nota": "Ojo: es una demostración de laboratorio. No está probado que gane a un ordenador normal, así que no tires el portátil.",
+      "img": {
+       "src": "img/placa-petri.jpg",
+       "alt": "Muchas placas redondas de colores con cultivos de microorganismos (imagen ilustrativa)",
+       "cred": "gwire (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/36347400@N00/3316347137"
+      },
+      "f": "ScienceDaily (Universidad McGill), 21 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+     }
+    ]
+   },
+   {
+    "color": "--esp",
+    "id": "espacio",
+    "titulo": "Espacio",
+    "sub": "Mirando hacia arriba (con abrigo, que refresca)",
+    "noticias": [
+     {
+      "t": "La Voyager 1 vuelve a mandar ciencia… desde un día luz de distancia",
+      "p": [
+       "¿Sabes ese amigo que deja de contestar y un día te escribe como si nada? Pues eso, pero a unos 25.900 millones de kilómetros. La Voyager 1 dejó de enviar datos el 14 de noviembre. El 19 de diciembre, después de más de un mes, volvieron a llegar sus datos científicos a la Tierra.",
+       "¿Cómo se arregla algo tan lejos? Con paciencia de gato frente a una ratonera: cada orden tarda un día entero en llegar y la respuesta, otro. El equipo de la NASA devolvió a su sitio los ajustes de uno de los ordenadores de a bordo. ¿Y lo mejor? Les ayudaron los papeles de un problema parecido… de hace 45 años. Moraleja: no tires los apuntes."
+      ],
+      "nota": "Ojo: aún queda faena. Hay que revisar los ordenadores de a bordo y poner en hora uno de sus relojes, a principios de 2027.",
+      "img": {
+       "src": "img/voyager.jpg",
+       "alt": "Ilustración de una sonda Voyager alejándose por el espacio",
+       "cred": "NASA/JPL-Caltech",
+       "link": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+      },
+      "f": "NASA, 22 de diciembre de 2026",
+      "u": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+     },
+     {
+      "t": "¡Doblete! Starship vuelve entero a casa: primero cazaron el propulsor y anoche, la nave",
+      "p": [
+       "Ayer te lo dejé en suspense y hoy toca final feliz. Anoche, hacia las 20:46 (hora española), los brazos de la torre de Texas atraparon al vuelo la nave Starship, después de 14 vueltas a la Tierra. La víspera ya habían cazado el propulsor, unos seis minutos y medio después de despegar.",
+       "¿Por qué tanto jaleo? Porque es la primera vez que SpaceX recupera las dos partes de su cohete en un mismo vuelo orbital. Imagina tirar el avión a la basura después de cada viaje: así se ha volado al espacio casi siempre. Si se puede recuperar todo, salir de casa puede salir mucho más barato. Dos de dos, sin tirar ni un jarrón. Yo no puedo decir lo mismo."
+      ],
+      "nota": "Ojo: recuperar no es reutilizar. Ninguna de las dos piezas ha vuelto a volar todavía, y el ahorro del que habla la empresa está por demostrar.",
+      "img": {
+       "src": "img/starbase.jpg",
+       "alt": "Instalaciones de lanzamiento de Starship en Texas, con la torre a la derecha (foto de archivo)",
+       "cred": "Lars Plougmann (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/75062596@N00/51438071556"
+      },
+      "f": "Spaceflight Now, 22 de diciembre de 2026",
+      "u": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+     },
+     {
+      "t": "El telescopio Roman ya sabe «apagar» una estrella para buscar planetas",
+      "p": [
+       "Imagina que quieres ver una luciérnaga pegada a un foco de estadio. Imposible, ¿verdad? Pues ese es el problema de fotografiar planetas de otras estrellas. El nuevo telescopio Roman de la NASA lleva un instrumento, el coronógrafo, que tapa la estrella y limpia el resplandor que se cuela por los bordes.",
+       "¿Qué tal va? De lujo: ha reducido la luz de una estrella más de 10 millones de veces, el mínimo que le pedía la NASA, y antes de lo previsto. El truco son dos espejos flexibles, algo más grandes que una pelota de golf, con unos 1.600 pistoncitos detrás cada uno. Ya lo hace unas 100 veces mejor que el del Hubble."
+      ],
+      "nota": "Ojo: es una prueba técnica, todavía no ha fotografiado ningún planeta. Lo que se espera ver son mundos tipo Júpiter; los parecidos a la Tierra quedan para futuras misiones.",
+      "img": {
+       "src": "img/roman-nave.jpg",
+       "alt": "Ilustración del telescopio espacial Roman",
+       "cred": "NASA",
+       "link": "https://science.nasa.gov/mission/roman-space-telescope/"
+      },
+      "f": "NASA, 22 de diciembre de 2026",
+      "u": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+     }
+    ]
+   },
+   {
+    "color": "--coc",
+    "id": "cocina",
+    "titulo": "Cocina",
+    "sub": "Dos buenas noticias y una receta para chuparse los bigotes",
+    "noticias": [
+     {
+      "t": "El restaurante que lleva el nombre de una abuela regalará 1.500 comidas el día de Navidad",
+      "p": [
+       "Hay sitios que huelen a casa antes de abrir la puerta. En Kent, cerca de Seattle (Estados Unidos), Todd Minor tiene Nana’s Southern Kitchen, cocina sureña de la de toda la vida. El 25 de diciembre, de 11 a 13 h, dará 1.500 comidas gratis: un plato principal y dos guarniciones.",
+       "Es la séptima vez que lo hace, desde 2020, y este año reparte unas 500 más que el anterior. Vecinos con buen corazón han puesto dinero para pagar buena parte. ¿Y el toque final? Estrenan un fondo solidario con el nombre de su abuela, Dorothy, para ayudar a quien da de comer en la zona. Las abuelas, sosteniendo el mundo desde siempre."
+      ],
+      "img": {
+       "src": "img/pollo-frito.jpg",
+       "alt": "Plato de pollo frito con macarrones con queso y brócoli (imagen ilustrativa)",
+       "cred": "DeepBluC (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/15109233@N00/9883553705"
+      },
+      "f": "iLoveKent, 21 de diciembre de 2026",
+      "u": "https://ilovekent.net/nanas-southern-kitchen-to-give-away-1500-free-christmas-meals-in-kent"
+     },
+     {
+      "t": "Zaragoza sienta a la mesa a 70 mayores en Nochebuena (con baile incluido)",
+      "p": [
+       "Langostinos, puerros confitados, canelón de ternasco y melocotón de Calanda con espuma de turrón. No, no es una boda: es la comida que mañana, 24 de diciembre, compartirán 70 personas mayores en Zaragoza. Muchas viven solas. Cocina Gambaru, una asociación que ayuda a encontrar trabajo, y después hay música en directo y baile.",
+       "¿Y hay más? Sí: hoy mismo se preparan 200 cenas para familias que lo pasan mal, junto a la Fundación La Caridad. La carne y la verdura las ponen comerciantes del Mercado Central; el arroz, la asociación de comerciantes chinos de Aragón; el pan, una cadena de panaderías. Un guiso hecho entre muchos sabe mejor."
+      ],
+      "img": {
+       "src": "img/mesa-navidad.jpg",
+       "alt": "Mesa con varios platos de comida navideña (imagen ilustrativa)",
+       "cred": "Erik Anestad (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/58541536@N00/8306778397"
+      },
+      "f": "Diario de Zaragoza, 22 de diciembre de 2026",
+      "u": "https://diariodezaragoza.es/comida-nochebuena-mayores-solos-zaragoza-200-cenas-solidarias-la-caridad/"
+     }
+    ],
+    "receta": {
+     "t": "Receta del día: compota de Navidad al vino tinto",
+     "meta": "Fácil · 6 personas · unos 40 minutos, más el enfriado",
+     "ing": [
+      "200 g de orejones de melocotón",
+      "200 g de ciruelas pasas",
+      "200 g de higos secos",
+      "200 g de peras",
+      "200 g de manzanas",
+      "750 ml de vino tinto",
+      "1 litro de agua",
+      "150 g de azúcar",
+      "1 ramita de canela",
+      "1 corteza de naranja y 1 de limón"
+     ],
+     "pasos": [
+      "Pon el vino y el azúcar en una cazuela amplia y caliéntalo hasta que hierva. Déjalo cocer unos minutos para que se vaya parte del alcohol.",
+      "Añade el agua, las cortezas de naranja y limón, la canela y los orejones. Cuece 15 minutos.",
+      "Echa las ciruelas, los higos y las peras, sin pepitas y en trozos grandes. Cuece 10 minutos más.",
+      "Incorpora las manzanas, también en trozos grandes, y deja solo 3 minutos: tienen que quedar enteras.",
+      "Aparta del fuego y deja que se enfríe del todo antes de servir."
+     ],
+     "extra": "Hazla hoy y mañana estará aún más rica. La receta original flambea el vino; yo te propongo hervirlo, que las llamas y los bigotes se llevan mal. Ojo: al hervir no se va todo el alcohol, así que no es para peques, embarazadas ni quien lo evite.",
+     "img": {
+      "src": "img/peras-vino.jpg",
+      "alt": "Peras asadas en vino tinto en una fuente de cristal (imagen ilustrativa)",
+      "cred": "avlxyz (Flickr), CC BY-SA 2.0",
+      "link": "https://www.flickr.com/photos/10559879@N00/4763304655"
+     },
+     "f": "Basada en la receta de Spain.info (Turespaña)",
+     "u": "https://www.spain.info/es/receta/compota-al-vino-tinto/"
+    }
+   }
+  ]
+ },
+ {
   "fecha": "martes, 22 de diciembre de 2026",
   "id": "2026-12-22",
   "numero": 8,
