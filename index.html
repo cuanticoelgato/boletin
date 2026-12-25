@@ -370,6 +370,253 @@ body.editando [data-k]:focus{outline:2px solid var(--acc);background:var(--tint)
 {
 const EDICIONES = [
  {
+  "fecha": "viernes, 25 de diciembre de 2026",
+  "id": "2026-12-25",
+  "numero": 11,
+  "intro": "¡Miau, feliz Navidad! He mirado debajo del árbol (vale, y encima) y te traigo regalos sin papel: un país que se despide de la malaria, dos babuinos a los que les va la marcha, comida a medida para las abejas, un ángel de nieve en el espacio, drones que irán a la Luna dando saltos… y canelones para mañana, que es San Esteban. Ponte cómodo, que esto se lee antes que el prospecto del juguete nuevo.",
+  "secciones": [
+   {
+    "color": "--salud",
+    "id": "salud",
+    "titulo": "Salud",
+    "sub": "Cosas buenas para tu cuerpo (y tu cabeza)",
+    "noticias": [
+     {
+      "t": "Un país entero dice adiós a la malaria: Bután pasa de casi 40.000 casos a cero contagios propios",
+      "p": [
+       "Imagina una enfermedad que en 1994 dio casi 40.000 casos en un país pequeñito del Himalaya. Ahora imagina el marcador a cero. Eso ha conseguido Bután: su último contagio local fue en noviembre de 2021 y la Organización Mundial de la Salud (OMS) acaba de darle el certificado de país libre de malaria.",
+       "¿El truco? Correr más que el mosquito. En cuanto aparece un caso, el tratamiento gratis empieza el mismo día y en 24-48 horas ya hay gente revisando casa por casa. Además, se coordinan con la India, que está al otro lado de la frontera. Con Bután ya son 48 países y un territorio. Yo también patrullo casa por casa, pero nadie me da un certificado."
+      ],
+      "nota": "Ojo: libre de malaria no significa riesgo cero. Pueden llegar casos de fuera, así que toca seguir vigilando.",
+      "img": {
+       "src": "img/butan-punakha.jpg",
+       "alt": "El monasterio fortaleza de Punakha, en Bután, junto al río (imagen ilustrativa)",
+       "cred": "Anja Disseldorp (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/45959769@N02/4966814567"
+      },
+      "f": "Organización Mundial de la Salud, 16 de diciembre de 2026",
+      "u": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "t": "Las lentejas de tu abuela y la tensión: ya hay una pista de por qué la fibra ayuda",
+      "p": [
+       "¿Te suena lo de «come más fibra»? Pues parece que en tu barriga hay toda una cadena de mensajes. Las bacterias del intestino se zampan la fibra y, al hacerlo, vuelven el intestino grueso un poco más ácido. Unas células de defensa notan esa acidez con un sensor llamado GPR65 y bajan la inflamación que sube la tensión.",
+       "¿Y cómo saben que ese sensor importa? Porque, en los modelos de laboratorio que no lo tenían, la tensión subía sola y la fibra protegía mucho menos. Con una semana de dieta rica en fibra, el cambio de acidez ya se podía medir. Hoy, entre turrón y turrón, un platito de legumbres no desentona. Es un trabajo de la Universidad Monash (Australia), en Nature Cardiovascular Research."
+      ],
+      "nota": "Ojo: lo principal se ha visto en animales; en personas solo hay pistas genéticas. No cambies tu medicación para la tensión sin hablar con tu médico.",
+      "img": {
+       "src": "img/lentejas.jpg",
+       "alt": "Un cuenco de madera con lentejas verdes (imagen ilustrativa)",
+       "cred": "WordRidden (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/97844767@N00/69655578"
+      },
+      "f": "ScienceDaily (Universidad Monash), 24 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
+     },
+     {
+      "t": "Ratones mayores con memoria de jovencitos: la clave estaba en la tripa",
+      "p": [
+       "Imagina que pierdes las llaves y la culpa es… de tu barriga. En ratones, al menos, algo de eso hay. Con la edad cambian las bacterias del intestino, aparece inflamación y el nervio vago, que es como el cable de teléfono entre la tripa y el cerebro, empieza a oírse mal. ¿Resultado? El hipocampo, la zona de los recuerdos, se apaga un poco.",
+       "¿Y lo mejor? Que se pudo arreglar la línea. Al estimular ese nervio, los ratones mayores hicieron las pruebas de memoria igual de bien que los jóvenes. Sí, un gato celebrando que los ratones se acuerden de todo. Es Navidad, hay tregua. El trabajo es de Stanford Medicine y el Instituto Arc, en Nature."
+      ],
+      "nota": "Ojo: solo se ha probado en ratones. No se sabe si en las personas pasa lo mismo.",
+      "img": {
+       "src": "img/raton-mano.jpg",
+       "alt": "Un ratón de laboratorio en una mano con guante azul (imagen ilustrativa)",
+       "cred": "theglobalpanorama (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/121483302@N02/13924249304"
+      },
+      "f": "ScienceDaily (Stanford Medicine), 24 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
+     }
+    ]
+   },
+   {
+    "color": "--inv",
+    "id": "investigacion",
+    "titulo": "Investigación",
+    "sub": "Ciencia que te deja con la boca abierta",
+    "noticias": [
+     {
+      "t": "Mako y Lome, los dos babuinos que pasan de lo fácil: prefieren los retos difíciles",
+      "p": [
+       "Imagina un videojuego donde el nivel fácil te da premio seguro. ¿Qué eliges? Pues lo fácil, claro. Eso hicieron casi todos los babuinos de un centro de investigación francés: de 22, la mayoría se quedó con la tarea más sencilla unas dos de cada tres veces. Premio y a otra cosa.",
+       "Pero Mako y Lome, no. Ellos iban a por las pantallas más difíciles, aunque tenían al lado la comida fácil. ¿Por qué? Quizá porque aprender también da gustito, algo que hasta ahora solo se había documentado en humanos. Y nadie los obligaba: entraban y salían cuando querían. Como gato, los respeto: yo también ignoro el juguete caro y elijo la caja. Lo publica PLOS One."
+      ],
+      "nota": "Ojo: son solo dos animales, de un grupo pequeño, en cautividad y muy entrenado. El propio equipo dice que compararlos con nosotros es prematuro.",
+      "img": {
+       "src": "img/babuinos.jpg",
+       "alt": "Un babuino de Guinea con una cría a la espalda (foto de archivo; no son los del estudio)",
+       "cred": "wwarby (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/26782864@N00/19189097179"
+      },
+      "f": "ScienceDaily (PLOS), 24 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+     },
+     {
+      "t": "Comida a medida para abejas: con el menú completo criaron hasta 15 veces más",
+      "p": [
+       "¿Te imaginas vivir a base de barritas energéticas? A muchas abejas les pasa algo parecido cuando falta polen: el sustituto que se les da no lleva todos los nutrientes. Un equipo de la Universidad de Oxford averiguó cuáles faltaban, seis grasas llamadas esteroles, y enseñó a una levadura a fabricarlas.",
+       "¿Y qué pasó? En invernaderos, las colonias con ese menú sacaron adelante hasta 15 veces más larvas. Hay otra pista en colmenas de verdad: un pienso parecido, probado en cinco explotaciones de Estados Unidos, dejó vivas al 85 % de las colonias tras el invierno, frente al 71 % con el de siempre. Buena falta hace, porque las abejas ayudan a llenar nuestro plato. Zumbido de aprobación."
+      ],
+      "nota": "Ojo: el estudio de Oxford es de 2025 y se ha vuelto a contar ahora con datos nuevos. El «hasta 15 veces» es de invernadero, y en la prueba de campo, de 2026, participó la empresa que vende el pienso.",
+      "img": {
+       "src": "img/abeja-flor.jpg",
+       "alt": "Una abeja de la miel sobre una flor (imagen ilustrativa)",
+       "cred": "jbaker5 (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/38875278@N08/3730360050"
+      },
+      "f": "ScienceDaily (Universidad de Oxford), 21 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+     },
+     {
+      "t": "Remolinos hechos con láser para girar cosas diminutas sin tocarlas",
+      "p": [
+       "Piensa en un barquito de papel dando vueltas en un remolino. Ahora hazlo tan pequeño que quepa bajo un microscopio. En el Instituto Tecnológico de Karlsruhe (Alemania) usan un láser para calentar puntitos del líquido y crear corrientes suaves. El objeto gira solo, sin pinzas ni agujas.",
+       "¿Y para qué quiere nadie marear una muestra? Para verla por todos los lados. Los microscopios sacan fotos muy nítidas, pero se les atraganta la profundidad. Si puedes girar la muestra en las tres dimensiones, puedes montar un modelo 3D. También podría servir para robots diminutos. Un láser que mueve cosas: por fin la ciencia trabaja para mí. Lo publica Light: Science & Applications."
+      ],
+      "nota": "Ojo: es una técnica de laboratorio. Los usos en robótica o fabricación son ideas de futuro.",
+      "img": {
+       "src": "img/laser-lab.jpg",
+       "alt": "Un investigador ajusta un montaje de láser (imagen ilustrativa; no es el del estudio)",
+       "cred": "NTNU, Faculty of Natural Sciences (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/92416586@N05/12188229746"
+      },
+      "f": "ScienceDaily (Instituto Tecnológico de Karlsruhe), 24 de diciembre de 2026",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261211205707.htm"
+     }
+    ]
+   },
+   {
+    "color": "--esp",
+    "id": "espacio",
+    "titulo": "Espacio",
+    "sub": "Hoy, con ángel y todo",
+    "noticias": [
+     {
+      "t": "Hay un ángel de nieve en el cielo… y sus alas las hace una estrella",
+      "p": [
+       "¿Te has tirado alguna vez en la nieve a mover los brazos? Pues ahí arriba hay uno gigantesco. La NASA ha elegido para hoy, día de Navidad, la imagen de S106, una región donde nacen estrellas, a unos 2.000 años luz. La llaman «el ángel de nieve celestial» y lo ha clavado.",
+       "En el centro manda una estrella con unas 20 veces la masa del Sol. ¿Su edad? Unos 100.000 años, que para una estrella es estar en pañales. Su luz ultravioleta hace brillar el gas de alrededor y le dibuja las alas. En la foto se han juntado el Hubble, el telescopio Subaru de Hawái y Chandra, que pone los puntitos morados. Y ayer la elegida fue otra zona de estrellas con forma de árbol de Navidad. Jugada maestra."
+      ],
+      "img": {
+       "src": "img/angel-s106.jpg",
+       "alt": "La región S106, con dos lóbulos de gas azulado que parecen las alas de un ángel",
+       "cred": "Rayos X: NASA/CXC/SAO; óptico e infrarrojo: NASA/ESA/STScI/HST, NAOJ/Mauna Kea/Subaru; procesado: NASA/CXC/SAO/L. Frattare",
+       "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+      },
+      "f": "NASA (imagen astronómica del día), 25 de diciembre de 2026",
+      "u": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+     },
+     {
+      "t": "Drones en la Luna, pero a saltos: así van los exploradores de la NASA",
+      "p": [
+       "¿Cómo vuelas un dron donde no hay aire? No lo vuelas: lo haces saltar. La misión MoonFall quiere mandar tres drones al polo sur de la Luna. Cada uno mide 2 metros de ancho, pesa unos 250 kilos con el depósito lleno y lleva seis motores de cohete pequeñitos. Podrán dar hasta cuatro saltos y recorrer unos 5 kilómetros en total.",
+       "La NASA acaba de contar cómo va la cosa. El programa de vuelo ya se ha probado con un dron comercial en el cauce seco de un arroyo, y tienen una maqueta a tamaño real impresa en 3D. ¿La misión? Hacer mapas y buscar pistas de hielo antes de que vayan los astronautas. Saltar, aterrizar de pie y curiosear: han diseñado un gato."
+      ],
+      "nota": "Ojo: aún están en desarrollo. El primer dron estaría listo para pruebas en cerca de un año y el despegue se espera antes de que acabe 2028.",
+      "img": {
+       "src": "img/polo-sur-luna.jpg",
+       "alt": "La zona del polo sur de la Luna, llena de cráteres, vista con un telescopio aficionado (foto de archivo)",
+       "cred": "Zoeff (Flickr), CC BY 2.0 (recortada)",
+       "link": "https://www.flickr.com/photos/38629746@N05/3911222230"
+      },
+      "f": "NASA/JPL, 23 de diciembre de 2026",
+      "u": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+     },
+     {
+      "t": "El Hubble pilla a una estrella «sorbiendo» el aire de un planeta con su campo magnético",
+      "p": [
+       "Imagina una pajita invisible entre una estrella y su planeta. Algo así ha visto el Hubble a unos 140 años luz. El planeta DS Tucanae A b, del tamaño de Neptuno, da una vuelta a su estrella cada ocho días. Está tan cerca que se le escapa la atmósfera. Hasta ahí, normal.",
+       "¿Lo raro? Que el gas no salía hacia fuera, sino hacia la estrella, a entre 100 y 400 kilómetros por segundo. El equipo se pasó años rascándose la cabeza. La mejor explicación es que el campo magnético de la estrella lo atrapa y se lo lleva como por un tobogán. Nunca se había visto. Y tranquilidad, que al planeta le queda cuerda para rato. Lo publica Nature Astronomy."
+      ],
+      "nota": "Ojo: es la explicación que mejor encaja con los datos y los modelos. Ahora buscan más casos.",
+      "img": {
+       "src": "img/ds-tucanae.jpg",
+       "alt": "Recreación artística del planeta DS Tucanae A b perdiendo gas hacia su estrella",
+       "cred": "Ilustración: NASA, ESA, Ralf Crawford (STScI)",
+       "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      },
+      "f": "NASA, 24 de diciembre de 2026",
+      "u": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+     }
+    ]
+   },
+   {
+    "color": "--coc",
+    "id": "cocina",
+    "titulo": "Cocina",
+    "sub": "Dos buenas noticias y una receta para chuparse los bigotes",
+    "noticias": [
+     {
+      "t": "Desayuno de Navidad gratis para todo el mundo, en recuerdo de una madre",
+      "p": [
+       "Hay herencias que no caben en un cajón. La madre de Denise Thompson era conocida en Gordonsville, en Virginia (Estados Unidos), por ayudar a quien lo necesitaba. Cuando murió, Denise quiso seguir con la costumbre. ¿Cómo? Abriendo hoy su restaurante, en el pueblo de Orange, para dar desayunos gratis. Y ya van cuatro años.",
+       "Al principio era solo para personas sin hogar. Pero Denise pensó que a alguien le podía dar apuro entrar con esa etiqueta, así que la quitó: entra quien quiera, de 8 a 11, y come lo que quiera. Sirven ella, su familia y gente voluntaria. A cambio no piden nada. Yo por un desayuno pido, insisto y maúllo, así que tomo nota."
+      ],
+      "img": {
+       "src": "img/desayuno-tortitas.jpg",
+       "alt": "Un plato de tortitas con beicon y una jarrita de sirope (imagen ilustrativa)",
+       "cred": "avlxyz (Flickr), CC BY-SA 2.0",
+       "link": "https://www.flickr.com/photos/10559879@N00/5053687131"
+      },
+      "f": "29News, 24 de diciembre de 2026",
+      "u": "https://www.29news.com/2026/12/24/orange-restaurant-opens-its-doors-free-christmas-breakfast-welcoming-everyone/"
+     },
+     {
+      "t": "Salpicón, sopa de marisco y costillas: el comedor social de León también se viste de fiesta",
+      "p": [
+       "Hoy, en el comedor social de León, no hay menú de diario. Hay salpicón de marisco, sopa de marisco, costillas al horno con setas y patatas, y dulces de Navidad. Con su sidra y su café. Lo organiza la Asociación Leonesa de Caridad para quienes no tienen recursos o pasan estos días en soledad.",
+       "¿Y solo hoy? Qué va: cinco menús especiales, desde la cena de anoche hasta la comida de Reyes, con las uvas de Nochevieja incluidas. Detrás están las Hijas de la Caridad y cerca de cien personas voluntarias. ¿Lo mejor? Que comer caliente está bien, pero que alguien te ponga la mesa de fiesta está mejor. ¿Has dicho marisco? Voy para allá."
+      ],
+      "img": {
+       "src": "img/catedral-leon.jpg",
+       "alt": "La catedral de León (imagen ilustrativa)",
+       "cred": "aherrero (Flickr), CC BY 2.0",
+       "link": "https://www.flickr.com/photos/10414027@N02/4489645856"
+      },
+      "f": "Heraldo de León, 24 de diciembre de 2026",
+      "u": "https://www.heraldodeleon.es/leon/cena-nochebuena-inicia-menus-especiales-navidad-comedor-social-leon/20261224202204124241.html"
+     }
+    ],
+    "receta": {
+     "t": "Receta del día: canelones de San Esteban",
+     "meta": "Fácil · 4 personas · 1 hora",
+     "ing": [
+      "400 g de carne picada de ternera",
+      "200 g de carne picada de cerdo",
+      "150 g de pechuga de pollo picada",
+      "100 g de foie gras en lata",
+      "1 cebolla",
+      "2 tomates maduros rallados",
+      "Un chorrito de brandy",
+      "12 láminas de pasta para canelones",
+      "400 ml de bechamel",
+      "Parmesano rallado, aceite de oliva y sal"
+     ],
+     "pasos": [
+      "Mezcla las tres carnes con un tenedor.",
+      "Pica la cebolla muy fina y póchala en aceite de oliva. Añade las carnes, sala y deja que se hagan.",
+      "Agrega el foie y el brandy, y espera a que se evapore el alcohol. Echa el tomate y cocina unos 30 minutos.",
+      "Tritura el relleno hasta que quede como una pasta.",
+      "Cuece las láminas según el paquete, escúrrelas, pon una cucharada de relleno en cada una y enróllalas.",
+      "Cubre el fondo de una fuente con un poco de bechamel, coloca los canelones, tápalos con el resto y espolvorea parmesano.",
+      "Hornea a 180 °C unos 10 minutos y gratina a 230 °C hasta que se doren."
+     ],
+     "extra": "En Cataluña se comen mañana, 26 de diciembre, y muchos los hacen con la carne que sobró de hoy: si tienes asado, desmenúzalo y ahórrate parte de la picada. Llevan gluten y lácteos, y el brandy no se evapora del todo; si hay peques, quítalo. Si desaparece uno de la fuente, yo no he sido.",
+     "img": {
+      "src": "img/canelones.jpg",
+      "alt": "Una fuente de canelones gratinados (en la foto, de espinacas y ricota)",
+      "cred": "avlxyz (Flickr), CC BY-SA 2.0",
+      "link": "https://www.flickr.com/photos/10559879@N00/4571026174"
+     },
+     "f": "Basada en la receta de Directo al Paladar",
+     "u": "https://www.directoalpaladar.com/recetas-de-pasta/receta-canelones-a-catalana-clasico-plato-dia-san-esteban"
+    }
+   }
+  ]
+ },
+ {
   "fecha": "jueves, 24 de diciembre de 2026",
   "id": "2026-12-24",
   "numero": 10,
